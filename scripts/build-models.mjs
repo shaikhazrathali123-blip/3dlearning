@@ -2,9 +2,10 @@
 import { existsSync, mkdirSync, readdirSync, rmSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import sharp from 'sharp';
 import { build } from 'vite';
 
-const ROOT = resolve(import.meta.dirname, '..'), MODELS = join(ROOT, 'models'), OUT = join(ROOT, 'public', 'play');
+const ROOT = resolve(import.meta.dirname, '..'), MODELS = join(ROOT, 'models'), OUT = join(ROOT, 'public', 'play'), THUMBS = join(ROOT, 'public', 'thumbs');
 export const IGNORE = new Set(['blender', 'test', 'README.md']); // source material that never reaches the page
 
 const newest = (path) => {
@@ -13,6 +14,7 @@ const newest = (path) => {
 };
 
 export async function buildModel(slug) {
+  mkdirSync(THUMBS, { recursive: true }); await makeThumb(slug);
   const root = join(MODELS, slug), outDir = join(OUT, slug), page = join(outDir, 'index.html');
   if (!existsSync(join(root, 'index.html'))) throw new Error(`models/${slug} has no index.html`);
   if (existsSync(page) && statSync(page).mtimeMs > Math.max(newest(root), statSync(join(ROOT, 'package-lock.json')).mtimeMs)) return;
@@ -20,10 +22,20 @@ export async function buildModel(slug) {
   console.log(`Built model: ${slug}`);
 }
 
+/** The small picture on a model card. Hundreds of these load quickly; the full covers would not. */
+async function makeThumb(slug) {
+  const from = ['cover.webp', 'cover.png', 'cover.jpg'].map((n) => join(MODELS, slug, 'public', n)).find(existsSync), to = join(THUMBS, `${slug}.webp`);
+  if (!from) return rmSync(to, { force: true });
+  if (existsSync(to) && statSync(to).mtimeMs > statSync(from).mtimeMs) return;
+  await sharp(from).resize(400, 314, { fit: 'cover' }).webp({ quality: 74 }).toFile(to);
+}
+
 export async function buildAll() {
   const slugs = readdirSync(MODELS).filter((n) => existsSync(join(MODELS, n, 'model.json')));
   mkdirSync(OUT, { recursive: true });
   for (const old of readdirSync(OUT)) if (!slugs.includes(old)) rmSync(join(OUT, old), { recursive: true });
+  mkdirSync(THUMBS, { recursive: true });
+  for (const old of readdirSync(THUMBS)) if (!slugs.includes(old.replace(/\.webp$/, ''))) rmSync(join(THUMBS, old));
   for (const slug of slugs) await buildModel(slug);
 }
 

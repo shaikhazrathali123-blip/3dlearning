@@ -1,5 +1,6 @@
 node_modules
 .next
 public/play
+public/thumbs
 *.blend1
 __pycache__

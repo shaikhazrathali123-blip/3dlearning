@@ -1,0 +1,11 @@
+{
+  "title": "Ammonia plant",
+  "subject": "Chemistry",
+  "shelf": "Chemical plants",
+  "summary": "Build a chemical plant from more than 650 pieces, follow the molecules round it, then set the pressure and heat yourself and work through the chemistry.",
+  "color": "#35d6c0",
+  "device": "Best on a computer with a mouse",
+  "added": "2026-12-30T07:05",
+  "topics": ["The loop", "Equilibrium", "Catalyst and rate", "Converter", "Recycle and purge", "Condensing", "Heat recovery", "Compression", "Vessel strength", "Why it matters"],
+  "also": ["Haber process", "Fertiliser", "Nitrogen", "Hydrogen"]
+}

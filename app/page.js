@@ -1,8 +1,7 @@
-import { Suspense } from 'react';
-import { listModels } from '../lib/models.js';
-import Library, { Deck } from '../components/Library.js';
+import { brief, listDoors, listModels, showable } from '../lib/models.js';
+import Home from '../components/Home.js';
 
-export default function Home() {
+export default function Page() {
   const models = listModels();
-  return <Suspense fallback={<Deck models={models} />}><Library models={models} /></Suspense>;
+  return <Home first={brief(showable(models))} doors={listDoors()} newest={models.slice(0, 8).map(brief)} total={models.length} />;
 }

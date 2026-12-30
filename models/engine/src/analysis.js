@@ -10,6 +10,8 @@ export const design = { ...BASE, rpm: 3000, load: 1 };
 export const state = { on: false, topic: 'motion', easy: false, forces: true };
 let R = solve(design), curve = null, topicDirty = true, charts = [];
 export const result = () => R;
+/** Opens a topic by its name. False if there is none. */
+export function openTopic(name) { const hit = Object.entries(TOPICS).find(([, t]) => t.name === name); if (hit) { state.topic = hit[0]; topicDirty = true; } return !!hit; }
 export function recalc() { R = solve(design); curve = null; topicDirty = true; }
 
 // ---- line charts ----------------------------------------------------------------------------

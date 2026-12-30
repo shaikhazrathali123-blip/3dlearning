@@ -1,0 +1,13 @@
+[
+  { "name": "Mechanics", "color": "#ffc83d", "line": "Engines, cars and machines that move", "shelves": ["Engines", "Cars", "Gears and drives", "Pumps and fluids", "Tools and machines"] },
+  { "name": "Space", "color": "#8ecbff", "line": "Rockets, satellites and life in orbit", "shelves": ["Rockets", "Satellites", "Landers and rovers", "Planets and orbits"] },
+  { "name": "Flight", "color": "#7fb0ff", "line": "How planes and helicopters stay up", "shelves": ["Wings and lift", "Planes", "Jet engines", "Helicopters"] },
+  { "name": "Robotics", "color": "#a6f04a", "line": "Machines that sense, think and move", "shelves": ["Flying robots", "Robot arms", "Walking and rolling robots", "Robot control"] },
+  { "name": "Electronics", "color": "#ff9d5c", "line": "Sensors, chips and circuits", "shelves": ["Sensors", "Basic parts", "Circuits", "Chips and computers", "Motors and power", "Radio and signals"] },
+  { "name": "Chemistry", "color": "#35d6c0", "line": "Molecules, reactions and the plants that make them", "shelves": ["Atoms and molecules", "Reactions", "Chemical plants", "Materials", "Lab equipment"] },
+  { "name": "Physics", "color": "#c79bff", "line": "Forces, light, heat and waves", "shelves": ["Forces and motion", "Light", "Heat", "Waves and sound", "Electricity and magnets", "Inside the atom"] },
+  { "name": "Energy", "color": "#ffe45c", "line": "Where our power comes from", "shelves": ["Batteries", "Solar and wind", "Power stations", "The power grid"] },
+  { "name": "Biology", "color": "#ff8fa3", "line": "Cells, bodies and living things", "shelves": ["Cells", "The human body", "Plants", "Animals"] },
+  { "name": "Earth", "color": "#74e39a", "line": "Rocks, weather and oceans", "shelves": ["Volcanoes and earthquakes", "Weather", "Oceans and rivers", "Rocks and minerals"] },
+  { "name": "Buildings", "color": "#e6c9a0", "line": "Bridges, towers and how they stand", "shelves": ["Bridges", "Towers and houses", "Tunnels and dams", "Building materials"] }
+]

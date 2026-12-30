@@ -210,4 +210,5 @@ renderer.setAnimationLoop((t) => {
 if (location.hash === '#test') { window.errs = []; addEventListener('error', (e) => errs.push(e.message)); }
 sync(); results(); size(); teach(lesson); frame(false);
 $('#lede').textContent = `Put a liquid rocket engine together by hand, from the bare chamber to the first firing. ${eng.pieces.length - 1} pieces of ${eng.parts.length - 1} kinds, one mouse.`;
+const asked = LESSONS.find((l) => l.name === new URLSearchParams(location.hash.slice(1)).get('lesson')); if (asked) { $('#explore').click(); teach(asked); } // a link to one lesson
 if (import.meta.env.DEV || location.hash === '#test') window.lab = { shop, show, get r() { return r; }, get eng() { return eng; }, camera, controls, renderer, scene, frame, load, teach, LESSONS, plume, fire };

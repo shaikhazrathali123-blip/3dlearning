@@ -115,3 +115,4 @@ body.title #intro { display: block; }
 
 /* easy explanations */
 #level { display: flex; margin: 0 0 12px; } #level button { flex: 1; padding: 8px 4px; font-size: 13.5px; } .easy p { font-size: 15.5px; line-height: 1.5; margin: 0 0 10px; color: #c6d8df; text-wrap: pretty; } .easy .like { font-weight: 500; color: #fff; } .easy h4 { font-size: 14.5px; font-weight: 600; margin: 14px 0 4px; } .easy .lead { font-size: 18px; color: var(--ink); margin-bottom: 14px; } .easy h3 { font-size: 16px; font-weight: 600; margin: 18px 0 4px; } .easy section { border: 1px solid var(--line); padding: 14px 16px; margin: 20px 0; } .easy section h3, .easy section p { margin: 0; } .easy dl { margin: 0; } .easy dt { font-weight: 600; } .easy dd { margin: 0 0 8px; color: #c6d8df; }
+@media (max-width: 700px) { #info.wide { left: 10px; right: auto; width: calc(100vw - 20px); max-height: 46vh; } body:has(#info.wide) #stages { display: none; } #info.wide #shot { display: none; } }

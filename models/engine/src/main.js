@@ -518,6 +518,7 @@ try {
   $('#go').onclick = () => { unlock(); if (some) { demo = false; enter((o, p) => s[o.type]?.[p.i] === '1'); } else begin(); };
   $('#fresh').onclick = () => { unlock(); begin(); };
   $('#explore').onclick = () => { unlock(); demo = true; W.orbit.autoRotate = false; setMode('inspect'); };
+  if (A.openTopic(new URLSearchParams(location.hash.slice(1)).get('lesson'))) { A.state.on = true; demo = true; W.orbit.autoRotate = false; setMode('run'); } // a link to one topic
   requestAnimationFrame(loop);
 } catch (e) { console.error(e); $('#lede').textContent = 'The workshop could not load. Check that this browser has WebGL turned on, then reload the page.'; }
 

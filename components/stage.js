@@ -198,7 +198,7 @@ export function createStage(canvas, { calm, onState }) {
   }
 
   async function fetchModel({ slug, holo, cover }) {
-    if (cache.has(slug)) return cache.get(slug);
+    if (cache.has(slug)) { const m = cache.get(slug); cache.delete(slug); cache.set(slug, m); return m; }
     let made = null;
     if (holo) made = prepare((await loader.loadAsync(holo)).scene);
     else if (cover) {
@@ -207,6 +207,11 @@ export function createStage(canvas, { calm, onState }) {
       made = prepare(flat, false); made.flat = true;
     }
     cache.set(slug, made);
+    for (const [old, m] of cache) { // a big library: keep the last few models in memory, free the rest
+      if (cache.size <= 6) break;
+      if (m === model || old === slug) continue;
+      m?.meshes.forEach((x) => { x.geometry.dispose(); x.material.dispose(); x.dispose(); }); cache.delete(old);
+    }
     return made;
   }
 
@@ -264,9 +269,10 @@ export function createStage(canvas, { calm, onState }) {
     last = { took, ratio }; ratio = Math.max(0.65, ratio * 0.75); resize();
   }
 
-  let gone = false, frame = 0, before = performance.now(), dive = 0, diving = false, slow = 0, count = 0;
+  let gone = false, seen = true, frame = 0, before = performance.now(), dive = 0, diving = false, slow = 0, count = 0;
   function tick(now) {
     if (gone) return;
+    if (!seen) { frame = 0; return; }
     frame = requestAnimationFrame(tick);
     const raw = (now - before) / 1000, dt = Math.min(raw, 0.05); before = now;
     // Too slow for this device: draw fewer pixels rather than drop frames.
@@ -295,6 +301,8 @@ export function createStage(canvas, { calm, onState }) {
     camera.lookAt(0, narrow ? 4.2 : 4.35, 0); camera.updateProjectionMatrix();
     composer.render(dt);
   }
+  // Scrolled out of view: nothing is drawn.
+  const sight = new IntersectionObserver(([e]) => { seen = e.isIntersecting; if (seen && !frame && !gone) { before = performance.now(); frame = requestAnimationFrame(tick); } }); sight.observe(canvas);
   resize(); frame = requestAnimationFrame(tick);
 
   if (process.env.NODE_ENV === 'development') window.stage = { renderer, scene, camera, composer, bloom, floor, sky, holder, target, set ratio(v) { settled = true; ratio = v; resize(); }, get ratio() { return ratio; } };
@@ -303,7 +311,7 @@ export function createStage(canvas, { calm, onState }) {
     show, toggle,
     dive() { diving = true; },
     dispose() {
-      gone = true; cancelAnimationFrame(frame); watch.disconnect();
+      gone = true; cancelAnimationFrame(frame); watch.disconnect(); sight.disconnect();
       canvas.removeEventListener('pointerdown', onDown); canvas.removeEventListener('pointermove', onMove); canvas.removeEventListener('pointerup', onUp); canvas.removeEventListener('pointercancel', onUp);
       for (const m of cache.values()) m?.meshes.forEach((x) => { x.geometry.dispose(); x.material.dispose(); x.dispose(); });
       scene.traverse((o) => { o.geometry?.dispose(); if (o.material) [o.material].flat().forEach((m) => m.dispose()); });
