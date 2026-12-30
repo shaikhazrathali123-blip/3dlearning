@@ -1,0 +1,92 @@
+[
+  {
+    "id": "python-basics",
+    "name": "First programs in Python",
+    "shelf": "Programming",
+    "needs": [],
+    "easy": "A program is a recipe that a computer follows exactly, step by step.",
+    "learn": ["Variables", "If and else", "Loops", "Your own functions"],
+    "can": "Write a program that changes km/h into m/s for a whole list.",
+    "try": "Write a game that picks a number and tells you \"higher\" or \"lower\"."
+  },
+  {
+    "id": "python-data",
+    "name": "Working with data in Python",
+    "shelf": "Programming",
+    "needs": ["python-basics"],
+    "easy": "Real data comes in long tables. A few lines of code can read, clean and draw them.",
+    "learn": ["Lists and dictionaries", "Reading files", "Drawing plots", "Finding mistakes in code"],
+    "can": "Load a table of measurements and draw a clear graph.",
+    "try": "Save a week of weather numbers in a file. Plot them with a program."
+  },
+  {
+    "id": "git",
+    "name": "Saving work and working together",
+    "shelf": "Programming",
+    "needs": ["python-basics"],
+    "easy": "Git keeps every version of your work, so a team can change the same project without losing anything.",
+    "learn": ["Commits", "Branches", "Joining changes", "Writing a clear message"],
+    "can": "Undo a mistake from last week without losing today's work.",
+    "try": "Put a small project in Git. Make three commits and go back to the first."
+  },
+  {
+    "id": "arrays",
+    "name": "Fast sums with NumPy",
+    "shelf": "Data and algorithms",
+    "needs": ["python-data", "matrices"],
+    "easy": "Instead of adding numbers one by one, you hand the computer a whole block at once.",
+    "learn": ["Arrays and their shapes", "Sums without loops", "Matrix multiplying", "Why shapes must match"],
+    "can": "Multiply two tables of numbers and predict the shape of the answer.",
+    "try": "Time a loop over a million numbers against one NumPy line."
+  },
+  {
+    "id": "algorithms",
+    "name": "Algorithms and speed",
+    "shelf": "Data and algorithms",
+    "needs": ["python-data"],
+    "easy": "There are many ways to sort a pile of cards. Some take minutes, some take all day.",
+    "learn": ["Searching and sorting", "Counting the steps", "Trees and graphs", "Trading memory for speed"],
+    "can": "Say which of two programs will cope with a million items.",
+    "try": "Sort a pack of cards in two different ways. Count the moves."
+  },
+  {
+    "id": "cfd",
+    "name": "Simulating air flow",
+    "shelf": "Simulation",
+    "needs": ["air-layers", "numerical-methods"],
+    "easy": "The computer cuts the air into millions of tiny boxes and works out how each one pushes the next.",
+    "learn": ["Making a mesh", "Boundary conditions", "Turbulence models", "Checking against a real test"],
+    "can": "Simulate air round a simple wing and say how far to trust it.",
+    "try": "Run a free tool such as OpenFOAM on its own example. Change one thing and compare."
+  },
+  {
+    "id": "fea",
+    "name": "Simulating strength",
+    "shelf": "Simulation",
+    "needs": ["stress", "matrices", "numerical-methods"],
+    "easy": "The computer cuts a part into small pieces and shows where it bends and where it may break.",
+    "learn": ["Elements and nodes", "Loads and supports", "Finer meshes", "Reading the coloured picture"],
+    "can": "Find the weakest place in a bracket and make it better.",
+    "try": "Simulate a simple beam. Compare the result with the formula."
+  },
+  {
+    "id": "bits",
+    "name": "How computers store things",
+    "shelf": "Computers and networks",
+    "needs": ["numbers"],
+    "easy": "Everything in a computer is made of switches that are on or off. Text, pictures and sound are all long rows of 0 and 1.",
+    "learn": ["Binary numbers", "Letters as numbers", "Memory and storage", "How a computer rounds decimals"],
+    "can": "Write your name in binary.",
+    "try": "Find the code number of each letter in your name and turn it into 0s and 1s."
+  },
+  {
+    "id": "services",
+    "name": "Putting a program online",
+    "shelf": "Computers and networks",
+    "needs": ["python-data", "git"],
+    "easy": "A web service waits for a question from any computer in the world and sends an answer back.",
+    "learn": ["Requests and answers", "A small web service", "Keeping secrets safe", "Coping with errors"],
+    "can": "Make a small service that another person can use from a browser.",
+    "try": "Put a tiny page online that answers with today's date."
+  }
+]

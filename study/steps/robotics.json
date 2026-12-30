@@ -1,0 +1,46 @@
+[
+  {
+    "id": "drone-parts",
+    "name": "Parts of a drone",
+    "shelf": "Flying robots",
+    "needs": [],
+    "easy": "A drone is a light frame with four motors, a battery and a small computer that keeps it level.",
+    "learn": ["Frame and motors", "Battery and speed controllers", "Flight controller", "Camera and radio"],
+    "can": "Name each part of a drone and say what it does.",
+    "try": "Build the drone in the library from its pieces.",
+    "see": ["drone"]
+  },
+  {
+    "id": "hovering",
+    "name": "Hovering and flying time",
+    "shelf": "Flying robots",
+    "needs": ["propellers", "work-energy", "batteries"],
+    "easy": "To hover, a drone pushes down as much air as it weighs. That costs power every second.",
+    "learn": ["Thrust equals weight", "Power to hover", "Flying time", "Why weight matters twice"],
+    "can": "Estimate how long a drone can hover.",
+    "try": "Add weight in the drone lab. Plot flying time against weight.",
+    "see": ["drone/Power", "drone/Flying time"]
+  },
+  {
+    "id": "forward-flight",
+    "name": "Flying forwards",
+    "shelf": "Flying robots",
+    "needs": ["hovering"],
+    "easy": "A drone leans to move. Some of its push holds it up, the rest pulls it along.",
+    "learn": ["Leaning and splitting thrust", "Drag at speed", "The best speed for range", "Wind"],
+    "can": "Find the speed that takes a drone the furthest.",
+    "try": "Find the best range speed in the drone lab. Then add weight and find it again.",
+    "see": ["drone/Forward flight"]
+  },
+  {
+    "id": "control",
+    "name": "Feedback control",
+    "shelf": "Robot control",
+    "needs": ["derivatives", "sensors"],
+    "easy": "Look, compare, correct, and do it again. That is how you ride a bicycle, and how machines stay steady.",
+    "learn": ["The feedback loop", "Proportional, integral and derivative", "Too weak and too strong", "Limits and delays"],
+    "can": "Tune a controller so that it is quick but does not shake.",
+    "try": "Balance a broom on your hand. Then try with your eyes shut and explain the difference.",
+    "see": ["drone/Control"]
+  }
+]

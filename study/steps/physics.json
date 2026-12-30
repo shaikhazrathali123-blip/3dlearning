@@ -1,0 +1,127 @@
+[
+  {
+    "id": "motion",
+    "name": "Speed and acceleration",
+    "shelf": "Forces and motion",
+    "needs": ["numbers"],
+    "easy": "Speed is how fast you go. Acceleration is how quickly that speed changes.",
+    "learn": ["Distance, speed and time", "Acceleration", "Graphs of motion", "Falling"],
+    "can": "Work out how long a car needs to reach 100 km/h.",
+    "try": "Time a toy car over one metre at the top and the bottom of a ramp.",
+    "see": ["engine/Motion"]
+  },
+  {
+    "id": "forces",
+    "name": "Forces and Newton's laws",
+    "shelf": "Forces and motion",
+    "needs": ["motion", "algebra"],
+    "easy": "Nothing speeds up, slows down or turns without a push or a pull.",
+    "learn": ["Balanced forces", "Force = mass × acceleration", "Every push has a push back", "Weight and friction"],
+    "can": "Find the force needed to speed up an 800 kg car from 0 to 100 km/h in three seconds.",
+    "try": "Pull a box with a spring scale on carpet and on tiles. Compare the readings."
+  },
+  {
+    "id": "work-energy",
+    "name": "Energy, work and power",
+    "shelf": "Forces and motion",
+    "needs": ["forces"],
+    "easy": "Energy lets you do things. Power is how fast you use it.",
+    "learn": ["Work = force × distance", "Energy of motion and of height", "Energy is never lost", "Power and efficiency"],
+    "can": "Find how much power a car needs to climb a hill.",
+    "try": "Run up some stairs with a stopwatch. Work out your own power in watts."
+  },
+  {
+    "id": "momentum",
+    "name": "Momentum and impulse",
+    "shelf": "Forces and motion",
+    "needs": ["forces"],
+    "easy": "Heavy and fast things are hard to stop. Spread the stop over more time and it hurts less.",
+    "learn": ["Momentum = mass × speed", "Impulse", "Collisions", "Pushing gas backwards to go forwards"],
+    "can": "Explain why crash zones are made to crumple.",
+    "try": "Drop an egg onto a hard floor and onto a cushion, inside a bag. Explain the difference."
+  },
+  {
+    "id": "pressure",
+    "name": "Pressure and fluids",
+    "shelf": "Forces and motion",
+    "needs": ["forces", "work-energy"],
+    "easy": "Pressure is a push spread over an area. Air and water both push on everything in them.",
+    "learn": ["Pressure = force / area", "Pressure in liquids and gases", "Flow through a pipe", "Bernoulli's idea"],
+    "can": "Explain why flow speeds up in a narrow pipe.",
+    "try": "Blow between two hanging sheets of paper. They move together: explain why.",
+    "see": ["engine/Pressure"]
+  },
+  {
+    "id": "turning",
+    "name": "Turning forces and spin",
+    "shelf": "Forces and motion",
+    "needs": ["forces", "triangles"],
+    "easy": "A long spanner turns a tight bolt with less effort. That turning push is called torque.",
+    "learn": ["Torque", "Balance and centre of mass", "Spin and moment of inertia", "Power from torque and speed"],
+    "can": "Find the torque at a wheel and the push it gives at the road.",
+    "try": "Balance a ruler with coins at different distances from the middle.",
+    "see": ["engine/Forces"]
+  },
+  {
+    "id": "cornering",
+    "name": "Going round a corner",
+    "shelf": "Forces and motion",
+    "needs": ["forces", "triangles"],
+    "easy": "A moving car wants to go straight on. To turn, something has to push it towards the inside.",
+    "learn": ["Circular motion", "Force towards the centre", "Speed, radius and grip", "Banked corners"],
+    "can": "Find the fastest safe speed for a corner.",
+    "try": "Swing a soft ball on a string. Feel how the pull grows with speed."
+  },
+  {
+    "id": "heat",
+    "name": "Heat and temperature",
+    "shelf": "Heat",
+    "needs": ["numbers"],
+    "easy": "Heat always flows from hot to cold. Metal feels cold because it takes heat from your hand quickly.",
+    "learn": ["Heat and temperature are different", "Three ways heat travels", "Heat capacity", "Insulators"],
+    "can": "Estimate how hot a brake disc gets in one stop.",
+    "try": "Put a metal and a wooden spoon in warm water. Feel which handle warms first."
+  },
+  {
+    "id": "thermodynamics",
+    "name": "Turning heat into motion",
+    "shelf": "Heat",
+    "needs": ["pressure", "heat", "powers"],
+    "easy": "Hot gas wants to grow. Let it push something and you have an engine, but some heat always escapes.",
+    "learn": ["The gas law", "First and second laws", "Pressure and volume diagrams", "The best possible efficiency"],
+    "can": "Explain why no engine can turn all of its fuel into motion.",
+    "try": "Put a balloon over an empty bottle. Stand it in warm water, then in cold.",
+    "see": ["engine/Power", "ammonia-plant/Heat recovery"]
+  },
+  {
+    "id": "vibration",
+    "name": "Vibration and springs",
+    "shelf": "Waves and sound",
+    "needs": ["forces", "differential-equations"],
+    "easy": "Push a swing at the right moment and it goes higher and higher. Machines can do that too, and break.",
+    "learn": ["Springs and dampers", "Natural frequency", "Resonance", "Calming a vibration"],
+    "can": "Predict how fast a mass on a spring will bounce.",
+    "try": "Hold a ruler over a table edge and flick it. Change the length and listen."
+  },
+  {
+    "id": "electricity",
+    "name": "Voltage, current and power",
+    "shelf": "Electricity and magnets",
+    "needs": ["algebra"],
+    "easy": "Voltage is the push, current is the flow, and resistance is how narrow the pipe is.",
+    "learn": ["Voltage and current", "Ohm's law", "Electrical power", "Staying safe"],
+    "can": "Find the current in a wire and say if it will get hot.",
+    "try": "Light a small LED from a coin cell. Find out why a bigger battery needs a resistor."
+  },
+  {
+    "id": "magnets",
+    "name": "Magnets and motors",
+    "shelf": "Electricity and magnets",
+    "needs": ["electricity", "turning"],
+    "easy": "A wire with current in it becomes a magnet. Switch it at the right time and it spins a motor.",
+    "learn": ["Magnetic fields", "Force on a wire", "How a motor turns", "A motor run backwards is a generator"],
+    "can": "Explain how one machine can both drive and brake a car.",
+    "try": "Wind wire round a nail and join it to a small battery for a few seconds. Pick up paper clips.",
+    "see": ["drone/Motor"]
+  }
+]

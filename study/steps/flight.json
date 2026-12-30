@@ -1,0 +1,44 @@
+[
+  {
+    "id": "lift",
+    "name": "Lift and drag",
+    "shelf": "Wings and lift",
+    "needs": ["pressure", "vectors"],
+    "easy": "A wing turns air downwards, and the air pushes the wing up. Drag is the price you pay.",
+    "learn": ["Where lift comes from", "Lift and drag numbers", "Angle of attack and stall", "Wind tunnels"],
+    "can": "Find how lift changes when speed doubles.",
+    "try": "Hold your hand flat in front of a strong fan. Tilt it slowly and feel the push.",
+    "see": ["drone/Propeller"]
+  },
+  {
+    "id": "air-layers",
+    "name": "Smooth and messy air",
+    "shelf": "Wings and lift",
+    "needs": ["lift", "powers"],
+    "easy": "Air sticks to a surface and slows down close to it. If this thin layer lets go, drag jumps up.",
+    "learn": ["The boundary layer", "Reynolds number", "Smooth and turbulent flow", "Flow that breaks away"],
+    "can": "Explain why a golf ball has dimples.",
+    "try": "Watch the smoke of a blown-out candle rise with an adult near. Find where it turns from smooth to messy."
+  },
+  {
+    "id": "downforce",
+    "name": "Downforce and ground effect",
+    "shelf": "Wings and lift",
+    "needs": ["lift", "air-layers"],
+    "easy": "A racing car wears its wings upside down. The floor close to the road sucks the car down even more.",
+    "learn": ["Wings upside down", "Front and rear balance", "Ground effect", "Downforce against drag"],
+    "can": "Explain why a racing car corners faster at high speed.",
+    "try": "Hang a spoon by its handle and let the curved back touch a stream of tap water. Watch which way it moves."
+  },
+  {
+    "id": "propellers",
+    "name": "Propellers",
+    "shelf": "Helicopters",
+    "needs": ["lift", "turning"],
+    "easy": "A propeller is a wing that goes round. It throws air one way and is pushed the other.",
+    "learn": ["Blade angle and pitch", "Thrust and torque", "Big and slow against small and fast", "Tip speed"],
+    "can": "Choose a propeller for long flights and one for racing.",
+    "try": "Change the propeller size in the drone lab. Watch the power.",
+    "see": ["drone/Propeller"]
+  }
+]

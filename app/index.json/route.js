@@ -1,4 +1,4 @@
-import { searchIndex } from '../../lib/models.js';
+import { fullIndex } from '../../lib/study.js';
 
 export const dynamic = 'force-static';
-export const GET = () => Response.json(searchIndex());
+export const GET = () => Response.json(fullIndex());

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "llm-idea",
+    "name": "What a language model does",
+    "shelf": "First ideas",
+    "needs": [],
+    "easy": "It reads some text and guesses the next piece. Then it adds that piece and guesses again.",
+    "learn": ["Guessing the next piece", "Prompts and answers", "Why it can be wrong and sound sure", "What it does not know"],
+    "can": "Explain to a friend how a chatbot writes a sentence.",
+    "try": "Start a sentence and let five friends each guess the next word. Compare the guesses."
+  },
+  {
+    "id": "learning-from-data",
+    "name": "Learning from examples",
+    "shelf": "Machine learning",
+    "needs": ["data-spread", "functions", "python-data"],
+    "easy": "Nobody writes the rule. You show examples, and the program finds a rule that fits.",
+    "learn": ["Examples and answers", "Measuring how wrong it is", "Training and test data", "Learning by heart is not learning"],
+    "can": "Fit a line to data and test it on data it has not seen.",
+    "try": "Predict the price of something from its size, using twenty real examples."
+  },
+  {
+    "id": "gradient-descent",
+    "name": "Learning by small steps",
+    "shelf": "Machine learning",
+    "needs": ["learning-from-data", "gradients"],
+    "easy": "Measure how wrong you are, take a small step that makes it less wrong, and repeat.",
+    "learn": ["The loss", "Step size", "Small batches", "When to stop"],
+    "can": "Pick a step size and explain what happens if it is too big.",
+    "try": "Fit a line by gradient descent without a library. Plot the loss at each step."
+  },
+  {
+    "id": "neural-networks",
+    "name": "Neural networks",
+    "shelf": "Neural networks",
+    "needs": ["gradient-descent", "arrays"],
+    "easy": "Each unit adds up its inputs and decides how much to pass on. Many simple units together can learn hard things.",
+    "learn": ["One neuron", "Layers", "Why it needs a bend between layers", "Classes and scores"],
+    "can": "Explain what one layer does to its input.",
+    "try": "Draw a network with two inputs by hand. Work out its output with a calculator."
+  },
+  {
+    "id": "backpropagation",
+    "name": "How a network finds its mistakes",
+    "shelf": "Neural networks",
+    "needs": ["neural-networks"],
+    "easy": "The mistake at the end is passed back through the network, so each number learns its share of the blame.",
+    "learn": ["The chain rule through layers", "Forward and backward", "Gradients that vanish or explode", "Checking your gradients"],
+    "can": "Work out every gradient of a tiny network by hand.",
+    "try": "Write backpropagation for a two-layer network. Check it against small changes."
+  },
+  {
+    "id": "pytorch",
+    "name": "Building networks with PyTorch",
+    "shelf": "Neural networks",
+    "needs": ["backpropagation", "git"],
+    "easy": "A library does the backward pass for you, so that you can think about the design.",
+    "learn": ["Tensors", "Automatic gradients", "The training loop", "Saving a model"],
+    "can": "Write a training loop from memory.",
+    "try": "Train a network to read handwritten digits. Look at the ones it gets wrong."
+  },
+  {
+    "id": "tokens",
+    "name": "Turning text into tokens",
+    "shelf": "Language models",
+    "needs": ["llm-idea", "bits", "python-data"],
+    "easy": "A model does not see letters or words. It sees numbered pieces of words, called tokens.",
+    "learn": ["Letters, words and pieces", "Joining common pairs", "The vocabulary", "Why some languages need more tokens"],
+    "can": "Split a sentence into tokens and explain the choice.",
+    "try": "Write a small tokeniser that joins the most common pair of letters ten times."
+  },
+  {
+    "id": "embeddings",
+    "name": "Words as vectors",
+    "shelf": "Language models",
+    "needs": ["tokens", "neural-networks", "vectors"],
+    "easy": "Each token becomes a list of numbers. Tokens used in similar ways end up close together.",
+    "learn": ["A vector for each token", "Nearness as meaning", "Position in the sentence", "Learned, not written by hand"],
+    "can": "Find the closest words to a given word.",
+    "try": "Load free word vectors. Look for the ten nearest words to \"engine\"."
+  },
+  {
+    "id": "attention",
+    "name": "Attention",
+    "shelf": "Language models",
+    "needs": ["embeddings", "matrices", "probability"],
+    "easy": "To understand \"it\" in a sentence, you look back at the other words. Attention lets every token do that.",
+    "learn": ["Query, key and value", "Scores into shares", "Not looking ahead", "Many heads"],
+    "can": "Work through attention for three tokens with small numbers.",
+    "try": "Do attention for three tokens on paper. Then check it with code."
+  },
+  {
+    "id": "transformer",
+    "name": "The transformer",
+    "shelf": "Language models",
+    "needs": ["attention", "pytorch"],
+    "easy": "Stack the same block many times: look around, then think. That is the shape of today's language models.",
+    "learn": ["The block", "Shortcuts round each layer", "Normalising", "Counting the parameters"],
+    "can": "Draw a transformer from memory and count its parameters.",
+    "try": "Read a short open-source GPT program. Write one sentence about each part."
+  },
+  {
+    "id": "training-text",
+    "name": "Collecting and cleaning text",
+    "shelf": "Training and running",
+    "needs": ["tokens", "algorithms"],
+    "easy": "A model learns from what it reads. Bad, repeated or stolen text makes a bad model.",
+    "learn": ["Where text comes from", "Removing repeats and rubbish", "Rights and privacy", "Keeping test text apart"],
+    "can": "Prepare a clean set of texts and say where each came from.",
+    "try": "Take three books that are free of copyright. Clean them and count the tokens."
+  },
+  {
+    "id": "pretraining",
+    "name": "Training a small model",
+    "shelf": "Training and running",
+    "needs": ["transformer", "training-text", "optimisation"],
+    "easy": "Now the model reads millions of tokens and corrects itself after every batch.",
+    "learn": ["The training run", "Learning rate over time", "Reading the loss curve", "Choosing from the next-token chances"],
+    "can": "Read a loss curve and say what went wrong.",
+    "try": "Train a very small GPT on one book, on a free or home graphics card."
+  },
+  {
+    "id": "scaling",
+    "name": "Training on many chips",
+    "shelf": "Training and running",
+    "needs": ["gpu", "pretraining"],
+    "easy": "Big models do not fit in one chip. The work is split, and the chips must keep talking to each other.",
+    "learn": ["Splitting the data", "Splitting the model", "Size, data and compute", "Saving in case of a crash"],
+    "can": "Estimate the compute for a model of a given size.",
+    "try": "Take a published model. Work out its memory from its number of parameters."
+  },
+  {
+    "id": "fine-tuning",
+    "name": "Teaching it to be helpful",
+    "shelf": "Training and running",
+    "needs": ["pretraining"],
+    "easy": "After reading, the model can continue text. Now it practises answering questions the way people want.",
+    "learn": ["Question and answer examples", "Changing only a few numbers (LoRA)", "Learning from people's choices", "Not forgetting the old skills"],
+    "can": "Say when to fine-tune and when a better prompt is enough.",
+    "try": "Write 50 good question and answer pairs about one subject you know well."
+  },
+  {
+    "id": "running-models",
+    "name": "Running a model quickly",
+    "shelf": "Training and running",
+    "needs": ["gpu", "transformer"],
+    "easy": "Every new token needs the whole model. Smart tricks remember old work and use smaller numbers.",
+    "learn": ["Remembering earlier tokens", "Smaller number formats", "Serving many people at once", "Speed against quality"],
+    "can": "Explain why the first token takes the longest.",
+    "try": "Run a small open model on your own computer in two sizes. Compare speed and answers."
+  },
+  {
+    "id": "retrieval",
+    "name": "Answering from your own documents",
+    "shelf": "Training and running",
+    "needs": ["embeddings", "services"],
+    "easy": "Let the model open the book. Find the right page first, then ask the question.",
+    "learn": ["Cutting documents into parts", "Searching by meaning", "Showing the source", "When nothing is found"],
+    "can": "Build a helper that names the page it used.",
+    "try": "Search ten of your own notes by meaning. See when it finds the wrong one."
+  },
+  {
+    "id": "evaluation",
+    "name": "Testing a model fairly",
+    "shelf": "Safe use",
+    "needs": ["data-spread", "probability", "pretraining"],
+    "easy": "One good answer proves nothing. Test with many questions it has not seen.",
+    "learn": ["Test sets", "Tests that leaked into training", "People as judges", "Is the difference real?"],
+    "can": "Compare two models and say how sure you are.",
+    "try": "Write 30 test questions before you change anything. Score the model before and after."
+  },
+  {
+    "id": "safe-ai",
+    "name": "Safe and honest use",
+    "shelf": "Safe use",
+    "needs": ["llm-idea", "evaluation"],
+    "easy": "A strong tool needs care. Know where it fails, who it could hurt and when a person must decide.",
+    "learn": ["Made-up facts", "Unfair answers", "Private data", "Tricks that fool a model"],
+    "can": "List the risks of your own helper and what you did about each.",
+    "try": "Try to make your own helper give a wrong answer. Write down what worked and fix it."
+  }
+]

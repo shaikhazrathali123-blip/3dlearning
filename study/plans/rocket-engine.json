@@ -1,0 +1,118 @@
+{
+  "title": "Design a rocket engine",
+  "order": 4,
+  "color": "#8ecbff",
+  "line": "From a balloon on a string to a full engine design on paper.",
+  "end": "You will design and simulate, not light fuel at home. Real tests belong to university teams and clubs with trained people and permission.",
+  "levels": [
+    {
+      "name": "Look and measure",
+      "who": "Ages 10 to 13",
+      "aim": "Know the parts and what each one does.",
+      "build": {
+        "name": "Balloon rocket",
+        "how": "Run a balloon along a string. Measure how far it goes with different amounts of air."
+      },
+      "steps": {
+        "numbers": "Thrust, mass and pressure need the right units.",
+        "rocket-parts": "Know the engine before you design it.",
+        "motion": "How a rocket gains speed.",
+        "atoms": "Fuel and oxygen are molecules.",
+        "python-basics": "You will simulate the engine later."
+      }
+    },
+    {
+      "name": "Push and heat",
+      "who": "Ages 13 to 15",
+      "aim": "Explain why a rocket goes up.",
+      "build": {
+        "name": "Water rocket",
+        "how": "With an adult, launch a plastic-bottle water rocket from a bought launcher. Find the amount of water that flies highest."
+      },
+      "steps": {
+        "algebra": "Turn the thrust formula round.",
+        "triangles": "Measure how high your rocket flew.",
+        "data-spread": "No two launches are the same.",
+        "forces": "Thrust against weight.",
+        "work-energy": "Fuel is stored energy.",
+        "heat": "The flame is hotter than the wall can stand.",
+        "materials": "What survives the heat?",
+        "electricity": "For sensors and valves."
+      }
+    },
+    {
+      "name": "How rockets work",
+      "who": "Ages 15 to 18",
+      "aim": "Get the main equations of a rocket.",
+      "build": {
+        "name": "Flight of a rocket in code",
+        "how": "Write a program that adds up thrust, weight and drag, step by step. Compare it with your water rocket."
+      },
+      "steps": {
+        "functions": "Read curves of thrust and pressure.",
+        "powers": "The rocket equation is a logarithm.",
+        "vectors": "A rocket leans as it climbs.",
+        "momentum": "Throw gas one way, go the other.",
+        "pressure": "Everything in the engine is about pressure.",
+        "turning": "For the pump shaft.",
+        "burning": "How much oxygen for how much fuel.",
+        "thrust": "The heart of the matter.",
+        "python-data": "Run your flight program and draw the results.",
+        "circuits": "Read temperature and pressure.",
+        "cad": "Draw the engine."
+      }
+    },
+    {
+      "name": "Engineering tools",
+      "who": "First years of university",
+      "aim": "Turn ideas into sizes.",
+      "build": {
+        "name": "Size an engine",
+        "how": "Use the rocket lab to design an engine for a chosen thrust. Check each size by hand with the equations."
+      },
+      "steps": {
+        "derivatives": "Find the best size.",
+        "integrals": "Add up thrust over the whole burn.",
+        "matrices": "For the big simulations.",
+        "thermodynamics": "Hot gas into fast gas.",
+        "nozzle": "Shapes the jet.",
+        "stress": "Holds the pressure in.",
+        "lift": "How air pushes on a moving shape.",
+        "sensors": "You cannot see inside, so you measure."
+      }
+    },
+    {
+      "name": "Inside the engine",
+      "who": "Later years of university",
+      "aim": "Work out the hard parts: cooling, pumps and stable burning.",
+      "build": {
+        "name": "Design review",
+        "how": "Write a full design on paper and defend it in front of a teacher or a student rocket team."
+      },
+      "steps": {
+        "differential-equations": "Heat, flow and vibration.",
+        "numerical-methods": "Solve what has no neat answer.",
+        "vibration": "Shaking can destroy an engine.",
+        "rocket-cooling": "Keeps the wall alive.",
+        "turbopumps": "Push fuel in against the pressure.",
+        "burn-stability": "Keeps the flame calm.",
+        "air-layers": "Gas close to the wall behaves differently."
+      }
+    },
+    {
+      "name": "Ready for a team",
+      "who": "Final years, in a team",
+      "aim": "Bring simulation, control and making together.",
+      "build": {
+        "name": "Join a rocket team",
+        "how": "Take one part of a student rocket project from design to test, with the team's safety officer and all permissions."
+      },
+      "steps": {
+        "cfd": "See the gas before you build.",
+        "fea": "See the stress before you build.",
+        "control": "Valves that open at the right moment.",
+        "making": "Parts for high pressure."
+      }
+    }
+  ]
+}

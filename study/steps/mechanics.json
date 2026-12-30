@@ -1,0 +1,145 @@
+[
+  {
+    "id": "car-parts",
+    "name": "Parts of a racing car",
+    "shelf": "Cars",
+    "needs": [],
+    "easy": "A racing car is a strong shell for the driver, with wheels, wings and power added round it.",
+    "learn": ["The survival cell", "Power unit and gearbox", "Suspension and wheels", "Wings and floor"],
+    "can": "Name the main parts of a racing car and say what each one does.",
+    "try": "Look at photos of a racing car from three sides. Label ten parts."
+  },
+  {
+    "id": "engine-cycle",
+    "name": "The four-stroke engine",
+    "shelf": "Engines",
+    "needs": ["pressure", "heat"],
+    "easy": "Suck, squeeze, bang, blow. Four strokes turn burning gas into spin.",
+    "learn": ["The four strokes", "Valves and timing", "Compression ratio", "Why engines have many cylinders"],
+    "can": "Say what every valve is doing at any moment of the cycle.",
+    "try": "Build the engine in the library. Run it slowly and call out each stroke.",
+    "see": ["engine/Motion", "engine/Pressure"]
+  },
+  {
+    "id": "engine-forces",
+    "name": "Forces and balance in an engine",
+    "shelf": "Engines",
+    "needs": ["engine-cycle", "turning", "vectors"],
+    "easy": "Pistons stop and start hundreds of times a second. Good engines make those shakes cancel out.",
+    "learn": ["Gas force and moving-mass force", "From piston push to torque", "Balance", "Torque and power curves"],
+    "can": "Explain why a four-cylinder engine still shakes a little.",
+    "try": "Change the piston mass in the engine lab. Watch what happens to the shaking force.",
+    "see": ["engine/Forces", "engine/Balance", "engine/Power"]
+  },
+  {
+    "id": "hybrid",
+    "name": "Hybrid power units",
+    "shelf": "Engines",
+    "needs": ["engine-forces", "batteries", "motor-drive"],
+    "easy": "A hybrid saves braking energy in a battery, then uses it to help the engine.",
+    "learn": ["Saving energy when braking", "Sharing work between engine and motor", "Battery limits", "When to spend the energy"],
+    "can": "Plan where on a lap to use the stored energy.",
+    "try": "Draw a lap as a line. Mark where the car can save energy and where to spend it."
+  },
+  {
+    "id": "gears",
+    "name": "Gears and drives",
+    "shelf": "Gears and drives",
+    "needs": ["turning", "work-energy"],
+    "easy": "Gears swap speed for turning force, like the gears on a bicycle.",
+    "learn": ["Gear ratios", "Choosing ratios", "Clutch and differential", "Losses"],
+    "can": "Choose a gear for a slow corner and for a long straight.",
+    "try": "Count the teeth on a bicycle. Work out how far one turn of the pedals takes you in each gear."
+  },
+  {
+    "id": "tyres",
+    "name": "Tyre grip",
+    "shelf": "Cars",
+    "needs": ["cornering", "vectors", "heat"],
+    "easy": "All the forces that drive, stop and turn a car go through four patches of rubber.",
+    "learn": ["Load and grip", "Slip angle", "Sharing grip between turning and braking", "Tyre temperature"],
+    "can": "Explain why a car cannot brake fully and turn fully at once.",
+    "try": "Drag a rubber eraser with one, two and three coins on top. Does grip grow evenly?"
+  },
+  {
+    "id": "brakes",
+    "name": "Brakes and cooling",
+    "shelf": "Cars",
+    "needs": ["work-energy", "heat", "turning", "tyres"],
+    "easy": "Brakes turn speed into heat. The hard part is getting rid of it.",
+    "learn": ["Pads and discs", "Brake balance", "Heat in one stop", "Cooling air"],
+    "can": "Work out the heat made when a car stops from 300 km/h.",
+    "try": "Spin a bicycle wheel off the ground and stop it with the brake ten times. When it is still, feel if the brake pad is warm."
+  },
+  {
+    "id": "suspension",
+    "name": "Suspension",
+    "shelf": "Cars",
+    "needs": ["tyres", "vibration"],
+    "easy": "Suspension lets the wheels follow the road while the car stays calm.",
+    "learn": ["Springs and dampers", "Wheel angles", "Weight moving from side to side", "Anti-roll bars"],
+    "can": "Explain why a stiffer front changes how a car turns.",
+    "try": "Press down on each corner of a parked family car. Count how many times it bounces."
+  },
+  {
+    "id": "vehicle-dynamics",
+    "name": "How the whole car handles",
+    "shelf": "Cars",
+    "needs": ["suspension", "downforce", "brakes", "gears"],
+    "easy": "Handling is a deal between tyres, springs, wings and the driver.",
+    "learn": ["Understeer and oversteer", "Weight transfer", "The g-g diagram", "Setup changes"],
+    "can": "Choose a setup change for a car that will not turn in.",
+    "try": "Take a racing game with setup options. Change one setting at a time and note the lap times."
+  },
+  {
+    "id": "lap-simulation",
+    "name": "Simulating a lap",
+    "shelf": "Cars",
+    "needs": ["vehicle-dynamics", "numerical-methods"],
+    "easy": "Before a car drives, a program drives it. It finds the fastest speed at every point of the track.",
+    "learn": ["A track as numbers", "Speed limit in each corner", "Speeding up and braking between corners", "Testing one change"],
+    "can": "Say how many seconds a lap changes if the car is 10 kg lighter.",
+    "try": "Program a point car on a track with four corners. Then change the grip."
+  },
+  {
+    "id": "crash-safety",
+    "name": "Keeping the driver safe",
+    "shelf": "Cars",
+    "needs": ["momentum", "composites"],
+    "easy": "The car may break so that the driver does not.",
+    "learn": ["Crumple zones", "The survival cell", "Halo, belts and helmet", "Crash tests in the rules"],
+    "can": "Explain how a nose cone slows a car gently.",
+    "try": "Build a paper bumper that saves an egg from a one-metre drop."
+  },
+  {
+    "id": "cad",
+    "name": "3D design (CAD)",
+    "shelf": "Tools and machines",
+    "needs": ["triangles"],
+    "easy": "CAD is drawing in 3D with exact sizes, so another person or a machine can make the part.",
+    "learn": ["Sketches and sizes", "Solid parts", "Putting parts together", "Technical drawings"],
+    "can": "Design a bracket that another person can make from your drawing.",
+    "try": "Model a real object from your desk in a free CAD program. Measure it first."
+  },
+  {
+    "id": "making",
+    "name": "Making real parts",
+    "shelf": "Tools and machines",
+    "needs": ["cad", "materials"],
+    "easy": "A drawing is only half the job. Each way of making a part has things it can and cannot do.",
+    "learn": ["Cutting, printing and moulding", "Tolerances", "Joining parts", "Checking the finished part"],
+    "can": "Choose the best way to make a part and say how exact it must be.",
+    "try": "3D print or cut a small part. Measure it and compare it with the drawing."
+  },
+  {
+    "id": "stress",
+    "name": "Stress, strain and safety",
+    "shelf": "Strength of parts",
+    "needs": ["forces", "algebra", "materials"],
+    "easy": "Stress is how hard a material is being pulled inside. Too much and it stretches, then breaks.",
+    "learn": ["Stress and strain", "Bending", "Safety factor", "Tiredness from repeated loads"],
+    "can": "Choose how thick a rod must be to hold a load safely.",
+    "try": "Bend a paper clip back and forth. Count the bends until it breaks.",
+    "see": ["ammonia-plant/Vessel strength", "rocket-engine/Strength", "drone/Frame"]
+  }
+]

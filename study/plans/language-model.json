@@ -1,0 +1,118 @@
+{
+  "title": "Build your own language model",
+  "order": 2,
+  "color": "#b9a2ff",
+  "line": "From guessing the next letter to a small chatbot that you trained yourself.",
+  "end": "The biggest models cost a fortune to train. You will build a small one from the same parts, then improve an open model that is already trained.",
+  "levels": [
+    {
+      "name": "First ideas",
+      "who": "Ages 10 to 13",
+      "aim": "See what a language model does, and write your first programs.",
+      "build": {
+        "name": "Guess the next word",
+        "how": "Play the model yourself. Take 20 sentences with the last word hidden, let friends guess, and count how often they are right."
+      },
+      "steps": {
+        "numbers": "Inside, a model is only numbers.",
+        "llm-idea": "Know the goal before you start.",
+        "python-basics": "The language that most AI work is written in.",
+        "bits": "How text and numbers sit in a computer."
+      }
+    },
+    {
+      "name": "Count and guess",
+      "who": "Ages 13 to 15",
+      "aim": "Build a tiny model that only counts letters.",
+      "build": {
+        "name": "Next-letter machine",
+        "how": "Count which letter follows which in one book. Use the chances to write new words. This is a real language model, only very small."
+      },
+      "steps": {
+        "algebra": "A model is one long formula with unknown numbers.",
+        "triangles": "Leads to the angle between two word arrows.",
+        "data-spread": "Tells a real improvement from luck.",
+        "probability": "A model's answer is a list of chances.",
+        "python-data": "Text is data, and there is a lot of it.",
+        "electricity": "The first step towards the chips.",
+        "heat": "Chips turn all their power into heat.",
+        "git": "Keep every experiment, so that you can go back."
+      }
+    },
+    {
+      "name": "Learn from data",
+      "who": "Ages 15 to 18",
+      "aim": "Let the computer find the rule by itself.",
+      "build": {
+        "name": "Your own tokeniser",
+        "how": "Write a tokeniser, train it on one book, and compare it with a published one on the same page."
+      },
+      "steps": {
+        "functions": "A model is one very big function.",
+        "powers": "Chances are turned into scores with logarithms.",
+        "vectors": "Every word becomes a vector.",
+        "learning-from-data": "The idea behind all of AI.",
+        "tokens": "The pieces that a model really reads.",
+        "algorithms": "Slow code is fine for a page, not for a library.",
+        "circuits": "From wires to logic."
+      }
+    },
+    {
+      "name": "The maths of learning",
+      "who": "First years of university",
+      "aim": "Learn how a network improves itself, step by step.",
+      "build": {
+        "name": "A network with no library",
+        "how": "Build a small network with only NumPy and train it to read handwritten digits. Reach 90 % on digits it has not seen."
+      },
+      "steps": {
+        "derivatives": "Which way should a number move?",
+        "matrices": "Every layer is a matrix multiplication.",
+        "gradients": "The same question for millions of numbers at once.",
+        "optimisation": "Training is a search for the lowest error.",
+        "arrays": "Matrix sums in one line of code.",
+        "gradient-descent": "The loop that trains every model.",
+        "neural-networks": "The parts that everything else is made of.",
+        "chips": "How a chip really adds and multiplies."
+      }
+    },
+    {
+      "name": "Inside the transformer",
+      "who": "Later years of university",
+      "aim": "Build each part of a modern language model yourself.",
+      "build": {
+        "name": "A small GPT",
+        "how": "Write a small transformer and train it on one book that is free of copyright. Compare its text with your next-letter machine."
+      },
+      "steps": {
+        "backpropagation": "How the blame for a mistake is shared out.",
+        "pytorch": "The tool that most research uses.",
+        "embeddings": "Where meaning becomes distance.",
+        "attention": "The idea that made today's models possible.",
+        "transformer": "The full design.",
+        "training-text": "A model is only as good as its reading.",
+        "gpu": "Why these chips, and what limits them.",
+        "pretraining": "Your own model learns to write."
+      }
+    },
+    {
+      "name": "Make it useful",
+      "who": "Final years and first job",
+      "aim": "Turn a model into a helper that people can trust.",
+      "build": {
+        "name": "A helper for one subject",
+        "how": "Take a small open model, fine-tune it, let it read your documents and put it online for a few people. Publish your test results, the bad ones too."
+      },
+      "steps": {
+        "fine-tuning": "From continuing text to answering questions.",
+        "evaluation": "Know if it got better, and prove it.",
+        "running-models": "Quick answers on small machines.",
+        "services": "So that other people can use it.",
+        "retrieval": "Answers with a source.",
+        "scaling": "How the big ones are trained.",
+        "data-centre": "What all this computing costs in power and water.",
+        "safe-ai": "So that it helps and does no harm."
+      }
+    }
+  ]
+}

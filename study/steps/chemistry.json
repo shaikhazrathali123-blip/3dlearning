@@ -1,0 +1,43 @@
+[
+  {
+    "id": "atoms",
+    "name": "Atoms and molecules",
+    "shelf": "Atoms and molecules",
+    "needs": [],
+    "easy": "Everything is made of atoms. Join them in different ways and you get water, rubber or steel.",
+    "learn": ["Atoms and elements", "Molecules", "Solids, liquids and gases", "Bonds"],
+    "can": "Explain why water boils but steel does not on the same stove.",
+    "try": "Build a water molecule from sweets and toothpicks. Then try methane."
+  },
+  {
+    "id": "burning",
+    "name": "Fuel and burning",
+    "shelf": "Reactions",
+    "needs": ["atoms", "heat"],
+    "easy": "Burning swaps partners between atoms and lets heat out. Too little air wastes fuel.",
+    "learn": ["A balanced reaction", "Fuel and air ratio", "Heat from a fuel", "Cleaner fuels"],
+    "can": "Work out how much air one kilogram of fuel needs.",
+    "try": "Watch an adult put a glass over a candle. Time how long it burns under different glasses.",
+    "see": ["rocket-engine/Combustion"]
+  },
+  {
+    "id": "materials",
+    "name": "Metals, plastics and ceramics",
+    "shelf": "Materials",
+    "needs": ["atoms"],
+    "easy": "Every material is good at something. Steel is tough, aluminium is light and rubber grips.",
+    "learn": ["Strength, stiffness and toughness", "Density", "Metals and alloys", "Choosing for the job"],
+    "can": "Choose a material for a part and defend your choice.",
+    "try": "Hang the same weight on strips of paper, plastic and foil. See which stretches and which tears."
+  },
+  {
+    "id": "composites",
+    "name": "Carbon fibre",
+    "shelf": "Materials",
+    "needs": ["materials", "stress"],
+    "easy": "Thin fibres are very strong when pulled. Glue holds them in place, and together they beat steel for their weight.",
+    "learn": ["Fibres and resin", "Direction of the layers", "Sandwich panels", "How it breaks"],
+    "can": "Choose the layer directions for a part that twists.",
+    "try": "Glue strips of paper in crossed layers. Compare with the same strips all one way."
+  }
+]

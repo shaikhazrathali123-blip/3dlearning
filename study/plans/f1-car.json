@@ -1,0 +1,130 @@
+{
+  "title": "Build an F1-style racing car",
+  "order": 1,
+  "color": "#ff7a5c",
+  "line": "From your first toy car to a single-seater built with a team.",
+  "end": "A real F1 car is made by hundreds of people. The same ideas fit in a Formula Student car, a real single-seater that university teams design, build and race.",
+  "levels": [
+    {
+      "name": "Look and measure",
+      "who": "Ages 10 to 13",
+      "aim": "Learn to measure, and know what every part of the car is for.",
+      "build": {
+        "name": "Rubber-band racer",
+        "how": "Build a car driven by a rubber band. Time it over two metres, five times, and find its mean speed."
+      },
+      "steps": {
+        "numbers": "Speed, mass and lap times are all numbers with units.",
+        "car-parts": "You need the names before you can design anything.",
+        "motion": "Racing is a contest of speed and acceleration.",
+        "atoms": "Fuel, rubber and carbon fibre all start here.",
+        "python-basics": "Every racing team runs on code."
+      }
+    },
+    {
+      "name": "How things move",
+      "who": "Ages 13 to 15",
+      "aim": "Use forces, energy and electricity to explain what a car does.",
+      "build": {
+        "name": "Ramp test",
+        "how": "Roll a model car down a ramp. Predict its speed from energy, measure it, and explain the gap."
+      },
+      "steps": {
+        "algebra": "Every formula in the car has to be turned round at some point.",
+        "triangles": "Wheel angles, wings and corners are all triangles.",
+        "data-spread": "A faster lap may only be luck. This tells you.",
+        "forces": "Grip, drag and thrust decide how the car moves.",
+        "work-energy": "Engine power goes into speed, and brakes take it out.",
+        "heat": "Tyres, brakes and engines only work at the right temperature.",
+        "electricity": "Sensors, motors and the battery all need it.",
+        "materials": "Choose the right stuff for every part."
+      }
+    },
+    {
+      "name": "The big ideas",
+      "who": "Ages 15 to 18",
+      "aim": "See how engine, corners and design work, and draw your first real parts.",
+      "build": {
+        "name": "Small racer from your own CAD",
+        "how": "Design a small car in CAD, make it from foam, wood or a 3D print, and test it in a straight line. Improve it twice."
+      },
+      "steps": {
+        "functions": "Engine power and tyre grip are read from curves.",
+        "powers": "Drag power grows with the cube of speed.",
+        "vectors": "Turning and braking forces add up as arrows.",
+        "turning": "Torque at the wheels is what pushes the car.",
+        "cornering": "Lap time is won in the corners.",
+        "momentum": "The rules for crash safety begin here.",
+        "pressure": "Air pushing on wings, and gas pushing on pistons.",
+        "engine-cycle": "The petrol half of the power unit.",
+        "burning": "How fuel turns into heat inside the engine.",
+        "circuits": "The car carries a large network of wires and sensors.",
+        "python-data": "Teams read thousands of numbers every lap.",
+        "cad": "Every part is drawn in 3D before it is made."
+      }
+    },
+    {
+      "name": "Engineering tools",
+      "who": "First years of university",
+      "aim": "Get the maths and engineering that every department of a racing team uses.",
+      "build": {
+        "name": "Design one real part",
+        "how": "Design a suspension bracket. Work out the loads, choose the material and safety factor, and make a drawing that a workshop could use."
+      },
+      "steps": {
+        "derivatives": "Find the best wing angle or gear ratio.",
+        "integrals": "Turn a power curve into speed and distance.",
+        "matrices": "Simulations solve thousands of equations at once.",
+        "stress": "Light parts win, as long as they do not break.",
+        "thermodynamics": "How much of the fuel can become motion.",
+        "engine-forces": "Pistons, crank and balance at high speed.",
+        "gears": "Keep the engine at its best speed all round the track.",
+        "magnets": "The electric half of the power unit.",
+        "batteries": "Store braking energy and give it back.",
+        "sensors": "A car you cannot measure cannot be improved.",
+        "lift": "The same idea as a plane wing, turned upside down."
+      }
+    },
+    {
+      "name": "Racing car engineering",
+      "who": "Later years of university",
+      "aim": "Go deep into air, tyres, suspension and control.",
+      "build": {
+        "name": "Lap time from a program",
+        "how": "Write a program that drives a simple car model round a real track map. Compare it with a published lap time."
+      },
+      "steps": {
+        "differential-equations": "Suspension, heat and motion are all equations of change.",
+        "numerical-methods": "The base under every simulation.",
+        "vibration": "Bumps and kerbs shake the whole car.",
+        "air-layers": "Where the air leaves the surface, downforce is lost.",
+        "downforce": "It lets the car corner far faster than its tyres alone could.",
+        "tyres": "Every force on the car goes through them.",
+        "suspension": "Keeps the tyres pressed on the road.",
+        "brakes": "From top speed to a slow corner in a few seconds.",
+        "composites": "The survival cell and wings are carbon fibre.",
+        "motor-drive": "Controls the electric motor.",
+        "control": "For power sharing, brake-by-wire and the gearbox."
+      }
+    },
+    {
+      "name": "Put the car together",
+      "who": "Final years, in a team",
+      "aim": "Join all departments into one car that is quick, legal and safe.",
+      "build": {
+        "name": "Formula Student car",
+        "how": "Join or start a Formula Student team. Take one system from rules to design, making and testing. A qualified person checks brakes, battery and safety before anyone drives."
+      },
+      "steps": {
+        "vehicle-dynamics": "Where tyres, wings, springs and brakes meet.",
+        "lap-simulation": "Shows which idea is worth the money.",
+        "cfd": "Shapes the wings and floor before the wind tunnel.",
+        "fea": "Takes weight out without breaking the part.",
+        "hybrid": "Engine and motor working as one power unit.",
+        "telemetry": "The pit wall sees what the car feels.",
+        "making": "From a drawing to a part that fits.",
+        "crash-safety": "No car races until it passes its crash tests."
+      }
+    }
+  ]
+}

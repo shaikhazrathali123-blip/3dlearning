@@ -1,0 +1,23 @@
+[
+  {
+    "id": "batteries",
+    "name": "Batteries",
+    "shelf": "Batteries",
+    "needs": ["electricity", "atoms"],
+    "easy": "A battery stores energy in chemicals and gives it back as electricity.",
+    "learn": ["Voltage, capacity and energy", "Cells in series and parallel", "Fast use makes heat", "Using them safely"],
+    "can": "Work out how long a battery will run a motor.",
+    "try": "Read the label of a power bank. Work out its energy in watt-hours.",
+    "see": ["drone/Battery"]
+  },
+  {
+    "id": "data-centre",
+    "name": "Power and cooling for computers",
+    "shelf": "The power grid",
+    "needs": ["electricity", "heat"],
+    "easy": "Every watt a computer uses turns into heat. Big computers need as much cooling as thinking.",
+    "learn": ["Power for one rack", "Moving the heat out", "Water and energy use", "Choosing the place"],
+    "can": "Estimate the energy used to train a model for a week.",
+    "try": "Read the power on a computer's label. Work out what one day of use costs."
+  }
+]

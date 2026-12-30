@@ -1,0 +1,98 @@
+{
+  "title": "Build a camera drone",
+  "order": 3,
+  "color": "#a6f04a",
+  "line": "From a paper propeller to a drone that you designed and programmed.",
+  "end": "Four motors, one small computer. Most steps in this plan have a 3D lesson in the library.",
+  "levels": [
+    {
+      "name": "Look and measure",
+      "who": "Ages 10 to 13",
+      "aim": "Know the parts, and learn to measure.",
+      "build": {
+        "name": "Paper helicopter",
+        "how": "Fold a paper helicopter and time its fall. Change the blade length and find the slowest one."
+      },
+      "steps": {
+        "numbers": "Mass, thrust and flying time are numbers with units.",
+        "drone-parts": "Know what you are building.",
+        "motion": "How fast it climbs, flies and falls.",
+        "atoms": "Batteries and plastics begin here.",
+        "python-basics": "You will program it later."
+      }
+    },
+    {
+      "name": "Forces and electricity",
+      "who": "Ages 13 to 15",
+      "aim": "Explain what keeps it in the air and what drives it.",
+      "build": {
+        "name": "Thrust on a scale",
+        "how": "With an adult, stand a small desk fan on a kitchen scale, blowing up. Read how much its push changes the weight."
+      },
+      "steps": {
+        "algebra": "Turn every formula round to get what you need.",
+        "triangles": "A leaning drone is a triangle of forces.",
+        "data-spread": "Sensors are never exact.",
+        "forces": "Thrust against weight.",
+        "work-energy": "Flying time is all about energy.",
+        "electricity": "From battery to motor.",
+        "materials": "Light, stiff and tough."
+      }
+    },
+    {
+      "name": "Air and motors",
+      "who": "Ages 15 to 18",
+      "aim": "See how propellers and motors work together.",
+      "build": {
+        "name": "Design it in the lab",
+        "how": "Use the drone lab to design a drone that hovers for 20 minutes. Write down why you chose each part."
+      },
+      "steps": {
+        "functions": "Read the curves of motors and propellers.",
+        "powers": "Hover power grows faster than weight.",
+        "vectors": "Split thrust into up and forwards.",
+        "pressure": "How air pushes back.",
+        "turning": "Motor torque, and why the propellers turn in opposite ways.",
+        "lift": "A propeller blade is a wing.",
+        "propellers": "The part that decides most of the flying time.",
+        "magnets": "What spins the motor.",
+        "circuits": "Join it all without smoke.",
+        "batteries": "Energy, weight and safety.",
+        "cad": "Draw your own frame."
+      }
+    },
+    {
+      "name": "Design and control",
+      "who": "First years of university",
+      "aim": "Make it steady, strong and efficient.",
+      "build": {
+        "name": "A frame that holds",
+        "how": "Make your own frame. Load it with four times the weight of the drone, hung from the motor mounts, and check that nothing bends for good."
+      },
+      "steps": {
+        "derivatives": "Needed for steady control.",
+        "hovering": "How long can it stay up?",
+        "forward-flight": "How far can it go?",
+        "stress": "A frame that survives a hard landing.",
+        "sensors": "How it knows which way is up.",
+        "motor-drive": "Four motors, changed hundreds of times a second.",
+        "embedded": "The code inside the flight controller."
+      }
+    },
+    {
+      "name": "Fly it",
+      "who": "Later years, in a club or team",
+      "aim": "Put it all together, and fly by the rules.",
+      "build": {
+        "name": "Your own drone",
+        "how": "Build it, test it with the propellers off, then tied down, then in a safe open place. Learn the drone rules of your country before the first flight."
+      },
+      "steps": {
+        "control": "Keeps it level in the wind.",
+        "telemetry": "Hear from it while it flies.",
+        "making": "Parts that fit the first time.",
+        "composites": "A frame that is light and stiff."
+      }
+    }
+  ]
+}

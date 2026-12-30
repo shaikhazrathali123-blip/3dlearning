@@ -7,7 +7,7 @@ export const count = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 /** The gateway as a picture, tinted with --light. */
 export const Gate = () => <div className="gate" aria-hidden="true" />;
 
-export const Bar = ({ q }) => <header className="bar"><Link className="brand" href="/">Model Library</Link><Search q={q} /></header>;
+export const Bar = ({ q }) => <header className="bar"><Link className="brand" href="/">Model Library</Link><Link className="all" href="/plans">Study plans</Link><Search q={q} /></header>;
 
 export function Card({ m, bare }) {
   return (

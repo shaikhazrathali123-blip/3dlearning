@@ -3,6 +3,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { Card, Gate, count } from './parts.js';
+import PlanCard from './PlanCard.js';
 import Search, { loadIndex } from './Search.js';
 import { recent } from './Player.js';
 
@@ -10,7 +11,7 @@ const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wrap = (k, n) => ((k % n) + n) % n;
 const KEPT = 'library-topic'; // coming back from a model, the library faces the same way
 
-export default function Home({ topics, newest, total }) {
+export default function Home({ topics, plans, newest, total }) {
   const [at, setAt] = useState(0), [picked, setPicked] = useState({}), [state, setState] = useState({ open: false, canOpen: false }), [drawn, setDrawn] = useState(false), [leaving, setLeaving] = useState(false), [before, setBefore] = useState([]);
   const canvas = useRef(null), stage = useRef(null), rail = useRef(null), router = useRouter();
   const n = topics.length, index = wrap(at, n), topic = topics[index], m = picked[topic.slug] ?? topic.first, now = useRef(null); now.current = { m, at };
@@ -56,12 +57,13 @@ export default function Home({ topics, newest, total }) {
       <div className="hero">
         {!drawn && <Gate />}
         <canvas ref={canvas} className={drawn ? 'on' : ''} aria-hidden="true" />
-        <header className="bar"><h1 className="brand">Model Library</h1><Search big /><a className="all" href="#topics">All topics</a></header>
+        <header className="bar"><h1 className="brand">Model Library</h1><Search big /><nav aria-label="Pages"><Link className="all" href="/plans">Study plans</Link><a className="all" href="#topics">All topics</a></nav></header>
         <section className="now" aria-live="polite">
           <h2>{m ? m.title : `No models in ${topic.name} yet`}</h2>
           {m && <Link className="enter" href={`/models/${m.slug}`} onClick={(e) => enter(e, `/models/${m.slug}`)}>Open model</Link>}
           {m && state.canOpen && <button className="apart" onClick={() => stage.current?.toggle()}>{state.open ? 'Put it together' : 'Take it apart'}</button>}
           {topic.count > 1 && <Link className="apart" href={`/subjects/${topic.slug}`}>See all {topic.count}</Link>}
+          {!topic.count && topic.steps > 0 && <Link className="enter" href={`/subjects/${topic.slug}`}>See what to learn</Link>}
         </section>
         {onShow.length > 1 && <ul className="picks" aria-label={`Models in ${topic.name}`}>
           {onShow.map((x) => <li key={x.slug}><button aria-pressed={x.slug === m?.slug} onClick={() => setPicked((p) => ({ ...p, [topic.slug]: x }))}>{x.title}</button></li>)}
@@ -73,15 +75,16 @@ export default function Home({ topics, newest, total }) {
         </nav>
       </div>
       <main>
+        {plans.length > 0 && <section className="shelf"><h2>Study plans</h2><ul className="plans">{plans.map((p) => <li key={p.slug}><PlanCard p={p} /></li>)}</ul></section>}
         {before.length > 0 && <Row name="Carry on" models={before} />}
         {total > 4 && <Row name="Newest models" models={newest} />}
         <section id="topics" className="shelf">
           <h2>All topics</h2>
           <ul className="topics">{topics.map((t) => (
             <li key={t.slug} style={{ '--own': t.color }}>
-              <h3>{t.count ? <Link href={`/subjects/${t.slug}`}>{t.name}</Link> : t.name}</h3>
-              <p>{t.count ? count(t.count, 'model') : 'No models yet'}</p>
-              <ul>{t.shelves.map((s) => <li key={s.slug}>{s.count ? <Link href={`/subjects/${t.slug}#${s.slug}`}>{s.name} <span>{s.count}</span></Link> : s.name}</li>)}</ul>
+              <h3>{t.count || t.steps ? <Link href={`/subjects/${t.slug}`}>{t.name}</Link> : t.name}</h3>
+              <p>{[t.count ? count(t.count, 'model') : 'No models yet', t.steps > 0 && count(t.steps, 'study step')].filter(Boolean).join(', ')}</p>
+              <ul>{t.shelves.map((s) => <li key={s.slug}>{s.count || s.steps ? <Link href={`/subjects/${t.slug}#${s.slug}`}>{s.name}{s.count > 0 && <span> {s.count}</span>}</Link> : s.name}</li>)}</ul>
             </li>
           ))}</ul>
         </section>

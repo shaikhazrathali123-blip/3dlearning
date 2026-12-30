@@ -1,5 +1,5 @@
 [
-  { "name": "Mechanics", "color": "#ffc83d", "line": "Engines, cars and machines that move", "shelves": ["Engines", "Cars", "Gears and drives", "Pumps and fluids", "Tools and machines"] },
+  { "name": "Mechanics", "color": "#ffc83d", "line": "Engines, cars and machines that move", "shelves": ["Engines", "Cars", "Gears and drives", "Pumps and fluids", "Tools and machines", "Strength of parts"] },
   { "name": "Space", "color": "#8ecbff", "line": "Rockets, satellites and life in orbit", "shelves": ["Rockets", "Satellites", "Landers and rovers", "Planets and orbits"] },
   { "name": "Flight", "color": "#7fb0ff", "line": "How planes and helicopters stay up", "shelves": ["Wings and lift", "Planes", "Jet engines", "Helicopters"] },
   { "name": "Robotics", "color": "#a6f04a", "line": "Machines that sense, think and move", "shelves": ["Flying robots", "Robot arms", "Walking and rolling robots", "Robot control"] },
@@ -9,5 +9,8 @@
   { "name": "Energy", "color": "#ffe45c", "line": "Where our power comes from", "shelves": ["Batteries", "Solar and wind", "Power stations", "The power grid"] },
   { "name": "Biology", "color": "#ff8fa3", "line": "Cells, bodies and living things", "shelves": ["Cells", "The human body", "Plants", "Animals"] },
   { "name": "Earth", "color": "#74e39a", "line": "Rocks, weather and oceans", "shelves": ["Volcanoes and earthquakes", "Weather", "Oceans and rivers", "Rocks and minerals"] },
-  { "name": "Buildings", "color": "#e6c9a0", "line": "Bridges, towers and how they stand", "shelves": ["Bridges", "Towers and houses", "Tunnels and dams", "Building materials"] }
+  { "name": "Buildings", "color": "#e6c9a0", "line": "Bridges, towers and how they stand", "shelves": ["Bridges", "Towers and houses", "Tunnels and dams", "Building materials"] },
+  { "name": "Maths", "color": "#e250ca", "line": "Numbers, shapes, change and chance", "shelves": ["Numbers and algebra", "Shapes and angles", "Functions and graphs", "Calculus", "Vectors and matrices", "Chance and data"] },
+  { "name": "Computing", "color": "#74e76a", "line": "Programs, data and simulation", "shelves": ["Programming", "Data and algorithms", "Simulation", "Computers and networks"] },
+  { "name": "AI and LLMs", "color": "#9696ee", "line": "How machines learn, and how chatbots like ChatGPT and Claude work", "shelves": ["First ideas", "Machine learning", "Neural networks", "Language models", "Training and running", "Safe use"] }
 ]

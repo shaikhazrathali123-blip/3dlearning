@@ -1,0 +1,152 @@
+[
+  {
+    "id": "numbers",
+    "name": "Numbers, fractions and units",
+    "shelf": "Numbers and algebra",
+    "needs": [],
+    "easy": "Every measurement is a number and a unit. \"300\" means nothing until you say kilometres per hour.",
+    "learn": ["Fractions, decimals and percentages", "Metres, kilograms and seconds", "Changing units, like km/h to m/s", "Rounding and sensible answers"],
+    "can": "Change 300 km/h into metres per second, and say if the answer makes sense.",
+    "try": "Measure a room in centimetres. Work out its area in square metres."
+  },
+  {
+    "id": "algebra",
+    "name": "Algebra and equations",
+    "shelf": "Numbers and algebra",
+    "needs": ["numbers"],
+    "easy": "A letter stands for a number you do not know yet. An equation is a balance: do the same to both sides.",
+    "learn": ["Using letters for numbers", "Rearranging a formula", "Solving for one unknown", "Two equations together"],
+    "can": "Turn v = d / t round to find the time.",
+    "try": "Take any formula with three letters. Rearrange it to find each letter in turn."
+  },
+  {
+    "id": "powers",
+    "name": "Powers and logarithms",
+    "shelf": "Numbers and algebra",
+    "needs": ["algebra"],
+    "easy": "Powers are repeated multiplying. A logarithm asks the question backwards: how many times did I multiply?",
+    "learn": ["Rules of powers", "Very big and very small numbers", "Logarithms", "Growth and decay"],
+    "can": "Use a logarithm to find how many doublings turn 1 into 1000.",
+    "try": "Fold a sheet of paper as often as you can. Work out how thick 40 folds would be."
+  },
+  {
+    "id": "triangles",
+    "name": "Triangles and angles",
+    "shelf": "Shapes and angles",
+    "needs": ["numbers"],
+    "easy": "Any slope, corner or wing can be cut into triangles. Know a little about a triangle and you can find the rest.",
+    "learn": ["Area and volume", "Pythagoras", "Sine, cosine and tangent", "Degrees and radians"],
+    "can": "Find the height of a building from its shadow.",
+    "try": "Measure a tree using only its shadow and a stick."
+  },
+  {
+    "id": "functions",
+    "name": "Functions and graphs",
+    "shelf": "Functions and graphs",
+    "needs": ["algebra"],
+    "easy": "A function is a machine: a number goes in, one number comes out. A graph is a picture of everything it can do.",
+    "learn": ["Straight lines and slope", "Curves and their shapes", "Reading a graph", "Sine waves"],
+    "can": "Look at a graph of speed and say when a car was braking.",
+    "try": "Record the temperature of a cup of tea each minute. Plot it and describe the curve."
+  },
+  {
+    "id": "derivatives",
+    "name": "Rates of change",
+    "shelf": "Calculus",
+    "needs": ["functions"],
+    "easy": "A speedometer shows how fast your position is changing right now. That is a derivative.",
+    "learn": ["Slope of a curve at a point", "Rules for derivatives", "Highest and lowest points", "Speed and acceleration"],
+    "can": "Find the speed at which a design uses the least power.",
+    "try": "Film a rolling ball beside a ruler. Work out its speed at three moments."
+  },
+  {
+    "id": "integrals",
+    "name": "Adding up change",
+    "shelf": "Calculus",
+    "needs": ["derivatives"],
+    "easy": "If you know the speed at every moment, you can add it all up and find how far you went.",
+    "learn": ["Area under a curve", "Undoing a derivative", "Work from a changing force", "Doing it by computer"],
+    "can": "Find the distance covered from a graph of speed.",
+    "try": "Write down your speed each minute on a bike or car ride. Add it up and compare with the real distance."
+  },
+  {
+    "id": "gradients",
+    "name": "Slopes in many directions",
+    "shelf": "Calculus",
+    "needs": ["derivatives", "vectors"],
+    "easy": "On a hillside the ground slopes differently each way you face. The gradient points straight uphill.",
+    "learn": ["Partial derivatives", "The gradient as a vector", "The chain rule with many steps"],
+    "can": "Find which of three settings changes the result most.",
+    "try": "Draw a contour map of a hill. Add arrows that point straight uphill."
+  },
+  {
+    "id": "differential-equations",
+    "name": "Equations of change",
+    "shelf": "Calculus",
+    "needs": ["integrals"],
+    "easy": "Some rules tell you how a thing changes, not what it is. Solving them gives its whole future.",
+    "learn": ["Growth and cooling", "A mass on a spring", "Starting conditions", "Systems of equations"],
+    "can": "Write the equation for a bouncing suspension and describe its motion.",
+    "try": "Hang a weight on a spring. Time ten bounces, change the weight and time it again."
+  },
+  {
+    "id": "numerical-methods",
+    "name": "Solving equations by computer",
+    "shelf": "Calculus",
+    "needs": ["differential-equations", "python-data"],
+    "easy": "Most real equations have no neat answer. A computer takes many small steps and gets very close.",
+    "learn": ["Small steps in time", "How errors grow", "Finding where a function is zero", "Checking a result"],
+    "can": "Simulate a falling ball with air drag and test it with smaller steps.",
+    "try": "Program a ball falling with drag. Halve the time step until the answer stops changing."
+  },
+  {
+    "id": "optimisation",
+    "name": "Finding the best answer",
+    "shelf": "Calculus",
+    "needs": ["gradients"],
+    "easy": "To find the lowest point in fog, feel the slope and step downhill. Many design problems are solved that way.",
+    "learn": ["What to make smallest or largest", "Limits you must keep", "Walking downhill", "Getting stuck in a dip"],
+    "can": "Pick the best design when two wishes pull against each other.",
+    "try": "Fold a sheet of card into an open box. Find the cut size that gives the most volume."
+  },
+  {
+    "id": "vectors",
+    "name": "Vectors",
+    "shelf": "Vectors and matrices",
+    "needs": ["triangles", "algebra"],
+    "easy": "A vector is an arrow. It has a size and a direction, like wind or a push.",
+    "learn": ["Adding arrows", "Splitting an arrow into parts", "The dot product", "Vectors as lists of numbers"],
+    "can": "Add two forces and find the total push.",
+    "try": "Pull a book with two strings at an angle. Predict where it goes, then test it."
+  },
+  {
+    "id": "matrices",
+    "name": "Matrices",
+    "shelf": "Vectors and matrices",
+    "needs": ["vectors"],
+    "easy": "A matrix is a table of numbers that turns one list into another. It can turn, stretch or mix.",
+    "learn": ["Multiplying a matrix and a vector", "Multiplying two matrices", "Solving many equations at once", "Rotation"],
+    "can": "Rotate a shape by multiplying its corners by a matrix.",
+    "try": "Draw a triangle on squared paper. Turn it by 90 degrees with a matrix."
+  },
+  {
+    "id": "data-spread",
+    "name": "Averages and spread",
+    "shelf": "Chance and data",
+    "needs": ["numbers"],
+    "easy": "One measurement can fool you. Many measurements show what is usual and how much things vary.",
+    "learn": ["Mean and median", "Spread and standard deviation", "Plotting data", "Errors in measurements"],
+    "can": "Say whether two sets of lap times are really different.",
+    "try": "Time a pendulum ten times. Find the mean and how far the times spread."
+  },
+  {
+    "id": "probability",
+    "name": "Chance",
+    "shelf": "Chance and data",
+    "needs": ["algebra", "data-spread"],
+    "easy": "Chance puts a number on \"maybe\", from 0 for never to 1 for always.",
+    "learn": ["Counting outcomes", "Chance when you already know something", "Distributions", "Choosing at random by weight"],
+    "can": "Work out the chance of the next letter after \"q\".",
+    "try": "Count which letter follows \"t\" on one page of a book. Turn the counts into chances."
+  }
+]

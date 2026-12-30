@@ -1,0 +1,68 @@
+[
+  {
+    "id": "rocket-parts",
+    "name": "Parts of a rocket engine",
+    "shelf": "Rockets",
+    "needs": [],
+    "easy": "A rocket engine pumps fuel and oxygen into a chamber, burns them and shoots the gas out.",
+    "learn": ["Tanks and pumps", "Injector", "Combustion chamber", "Nozzle"],
+    "can": "Follow the fuel from the tank to the flame.",
+    "try": "Build the rocket engine in the library. Say what each part does.",
+    "see": ["rocket-engine/Cycle"]
+  },
+  {
+    "id": "thrust",
+    "name": "Thrust and the rocket equation",
+    "shelf": "Rockets",
+    "needs": ["momentum", "powers"],
+    "easy": "A rocket throws gas down to go up. Most of its weight at launch is fuel.",
+    "learn": ["Thrust from moving gas", "Specific impulse", "The rocket equation", "Why rockets have stages"],
+    "can": "Work out how much fuel a speed change needs.",
+    "try": "Let go of a blown-up balloon on a string track. Try different amounts of air.",
+    "see": ["rocket-engine/Thrust"]
+  },
+  {
+    "id": "nozzle",
+    "name": "Nozzles and very fast gas",
+    "shelf": "Rockets",
+    "needs": ["thermodynamics", "thrust"],
+    "easy": "Squeeze the gas until it reaches the speed of sound, then let it spread. It goes even faster.",
+    "learn": ["Speed of sound", "Narrow then wide", "Expansion and outside pressure", "Shock waves"],
+    "can": "Choose a nozzle for the ground and one for space.",
+    "try": "Change the nozzle size in the rocket lab. Watch the thrust at sea level and in space.",
+    "see": ["rocket-engine/Nozzle"]
+  },
+  {
+    "id": "rocket-cooling",
+    "name": "Cooling and injectors",
+    "shelf": "Rockets",
+    "needs": ["nozzle", "burning"],
+    "easy": "The flame is hotter than the melting point of the wall. Cold fuel runs through the wall and saves it.",
+    "learn": ["Heat flow into the wall", "Cooling channels", "Mixing fuel and oxygen", "Film cooling"],
+    "can": "Explain how a metal wall survives the flame.",
+    "try": "Change the cooling in the rocket lab. Find where the wall gets too hot.",
+    "see": ["rocket-engine/Cooling", "rocket-engine/Injector"]
+  },
+  {
+    "id": "turbopumps",
+    "name": "Turbopumps",
+    "shelf": "Rockets",
+    "needs": ["thermodynamics", "turning", "stress"],
+    "easy": "A pump about as big as a car engine can empty a swimming pool in minutes.",
+    "learn": ["Pumps and turbines", "Engine cycles", "Bubbles that harm the pump", "Very fast shafts"],
+    "can": "Explain why pumps let the tanks be light.",
+    "try": "Raise the chamber pressure in the rocket lab. Watch the pump power.",
+    "see": ["rocket-engine/Turbopump"]
+  },
+  {
+    "id": "burn-stability",
+    "name": "Burning without shaking",
+    "shelf": "Rockets",
+    "needs": ["vibration", "rocket-cooling"],
+    "easy": "Flames and sound can feed each other. If they do, an engine can shake itself apart.",
+    "learn": ["Sound in a chamber", "How flame and sound feed each other", "Baffles", "Testing"],
+    "can": "Explain what a baffle does.",
+    "try": "Blow across bottles with different amounts of water. Link the note to the size of the space.",
+    "see": ["rocket-engine/Stability"]
+  }
+]

@@ -19,6 +19,20 @@ Library, topic, shelf, model, lesson. For example: Chemistry, Chemical plants, A
 
 That is all: the library gets a new bay, with a colour of its own. Add as many as you like, because only the five nearest bays are ever drawn. To rename, reorder or recolour, edit `library.json`. If you rename one, change it in its models too: `npm test` tells you which.
 
+## Study plans
+
+A study plan leads to one goal, such as building a racing car, level by level and across topics. It lives in two places:
+
+- `study/steps/<topic>.json` holds the things to learn. Each step is written once, sits on a shelf of its topic, and lists the steps it `needs` first. `see` links it to 3D models and lessons, like `"engine/Forces"`.
+- `study/plans/<plan>.json` puts steps into levels for one goal. Beside each step stands why this goal needs it, and each level ends with something to build.
+
+Because steps are shared, a student who has learned Vectors for the car has also learned it for every other plan. Progress is kept on the student's own device.
+
+    npm run new-plan                                                          # shows all plans and steps
+    npm run new-plan -- "Build a robot arm" control gears motor-drive cad     # a plan that ends with these steps
+
+The second line finds everything those steps need and puts it into levels. Then fill in the words. To add a step, copy one in its topic's file and change it. When a new 3D lesson is ready, add it to `see`. `npm test` tells you if a step comes too early, a link is wrong or some text is missing.
+
 ## Add a model
 
     npm run new-model                                          # shows all topics and shelves
@@ -68,6 +82,9 @@ If `model.glb` is large, or the model is a full app, add a lighter `public/holo.
 | `components/stage.js` | The 3D scene on the home page: camera, light, and the model in the archway |
 | `components/hall.js` | The bays and shelves of the 3D library |
 | `lib/models.js` | Reads and checks `library.json` and `models/` |
+| `study/` | The study plans and their steps |
+| `lib/study.js` | Reads and checks `study/` |
+| `components/Plan.js` | A study plan as a map of levels and topics |
 | `lib/search.js` | Search, with forgiveness for typing mistakes |
 | `public/gate.webp` | The gateway as a grey picture. Each page tints it with the topic's colour |
 | `scripts/` | Builds each model into `public/play/`, with small pictures in `public/thumbs/` (generated, do not edit) |

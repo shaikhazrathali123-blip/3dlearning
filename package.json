@@ -8,6 +8,7 @@
     "build": "node scripts/build-models.mjs && next build",
     "start": "next start",
     "new-topic": "node scripts/new-topic.mjs",
+    "new-plan": "node scripts/new-plan.mjs",
     "new-model": "node scripts/new-model.mjs",
     "test": "node --test \"models/*/test/*.test.js\" \"test/*.test.js\""
   },

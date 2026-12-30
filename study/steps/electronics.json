@@ -1,0 +1,75 @@
+[
+  {
+    "id": "circuits",
+    "name": "Simple circuits",
+    "shelf": "Circuits",
+    "needs": ["electricity"],
+    "easy": "Electricity needs a full loop. Parts along the loop decide how much flows and when.",
+    "learn": ["Series and parallel", "Resistors and capacitors", "Reading a circuit diagram", "Using a meter"],
+    "can": "Build a circuit from a diagram and find a fault in it.",
+    "try": "Build a light with a switch on a breadboard. Then add a second light."
+  },
+  {
+    "id": "sensors",
+    "name": "Sensors",
+    "shelf": "Sensors",
+    "needs": ["circuits", "data-spread"],
+    "easy": "A sensor turns something real, like heat or speed, into a voltage a computer can read.",
+    "learn": ["Kinds of sensor", "Turning a voltage into a number", "Noise", "Checking against a known value"],
+    "can": "Choose a sensor and say how far to trust its number.",
+    "try": "Compare the step counter on a phone with your own count over 100 steps.",
+    "see": ["drone/Sensors"]
+  },
+  {
+    "id": "embedded",
+    "name": "Programming a small controller",
+    "shelf": "Chips and computers",
+    "needs": ["circuits", "python-basics"],
+    "easy": "A tiny computer on a board reads sensors and switches things, thousands of times a second.",
+    "learn": ["Inputs and outputs", "Reading a sensor", "Timing", "Safe states when things fail"],
+    "can": "Make a light react to a sensor.",
+    "try": "Use a beginner board such as Arduino or micro:bit to make a night light."
+  },
+  {
+    "id": "chips",
+    "name": "From switches to chips",
+    "shelf": "Chips and computers",
+    "needs": ["circuits", "bits"],
+    "easy": "A transistor is a switch with no moving parts. Billions of them make a chip that can add.",
+    "learn": ["The transistor", "Logic gates", "An adder", "Memory and clock"],
+    "can": "Draw how a few gates add two numbers.",
+    "try": "Build an adder in a free logic simulator."
+  },
+  {
+    "id": "gpu",
+    "name": "Chips for AI",
+    "shelf": "Chips and computers",
+    "needs": ["chips", "matrices"],
+    "easy": "A normal processor is a few fast workers. A graphics chip is thousands of simple ones, all doing sums together.",
+    "learn": ["Doing many sums at once", "Memory size and speed", "Number formats", "What slows a model down"],
+    "can": "Work out if a model fits into the memory of a graphics card.",
+    "try": "Look up the memory of two graphics cards. How many billion 16-bit numbers fit in each?"
+  },
+  {
+    "id": "motor-drive",
+    "name": "Driving a motor",
+    "shelf": "Motors and power",
+    "needs": ["magnets", "circuits"],
+    "easy": "A motor controller switches the coils on and off very quickly, so that the magnet always chases them.",
+    "learn": ["Switching power on and off", "Three phases", "Sensing the position", "Heat in the switches"],
+    "can": "Explain how the throttle changes a motor's speed.",
+    "try": "Watch the switching in the drone lab as you change the throttle.",
+    "see": ["drone/Speed controller"]
+  },
+  {
+    "id": "telemetry",
+    "name": "Radio and live data",
+    "shelf": "Radio and signals",
+    "needs": ["sensors", "powers"],
+    "easy": "A car or drone talks all the time. Radio carries its numbers to people who can act on them.",
+    "learn": ["Radio waves", "Signal and noise", "Range", "Turning a stream of numbers into a decision"],
+    "can": "Explain why a signal gets weak with distance.",
+    "try": "Walk away from a Wi-Fi router. Note the signal strength every five steps and plot it.",
+    "see": ["drone/Radio link"]
+  }
+]
