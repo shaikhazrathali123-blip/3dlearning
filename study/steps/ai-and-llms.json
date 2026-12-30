@@ -7,7 +7,8 @@
     "easy": "It reads some text and guesses the next piece. Then it adds that piece and guesses again.",
     "learn": ["Guessing the next piece", "Prompts and answers", "Why it can be wrong and sound sure", "What it does not know"],
     "can": "Explain to a friend how a chatbot writes a sentence.",
-    "try": "Start a sentence and let five friends each guess the next word. Compare the guesses."
+    "try": "Start a sentence and let five friends each guess the next word. Compare the guesses.",
+    "see": ["language-model/Next word"]
   },
   {
     "id": "learning-from-data",
@@ -17,7 +18,8 @@
     "easy": "Nobody writes the rule. You show examples, and the program finds a rule that fits.",
     "learn": ["Examples and answers", "Measuring how wrong it is", "Training and test data", "Learning by heart is not learning"],
     "can": "Fit a line to data and test it on data it has not seen.",
-    "try": "Predict the price of something from its size, using twenty real examples."
+    "try": "Predict the price of something from its size, using twenty real examples.",
+    "see": ["language-model/Training"]
   },
   {
     "id": "gradient-descent",
@@ -27,7 +29,8 @@
     "easy": "Measure how wrong you are, take a small step that makes it less wrong, and repeat.",
     "learn": ["The loss", "Step size", "Small batches", "When to stop"],
     "can": "Pick a step size and explain what happens if it is too big.",
-    "try": "Fit a line by gradient descent without a library. Plot the loss at each step."
+    "try": "Fit a line by gradient descent without a library. Plot the loss at each step.",
+    "see": ["language-model/Training"]
   },
   {
     "id": "neural-networks",
@@ -37,7 +40,8 @@
     "easy": "Each unit adds up its inputs and decides how much to pass on. Many simple units together can learn hard things.",
     "learn": ["One neuron", "Layers", "Why it needs a bend between layers", "Classes and scores"],
     "can": "Explain what one layer does to its input.",
-    "try": "Draw a network with two inputs by hand. Work out its output with a calculator."
+    "try": "Draw a network with two inputs by hand. Work out its output with a calculator.",
+    "see": ["language-model/Feed-forward"]
   },
   {
     "id": "backpropagation",
@@ -47,7 +51,8 @@
     "easy": "The mistake at the end is passed back through the network, so each number learns its share of the blame.",
     "learn": ["The chain rule through layers", "Forward and backward", "Gradients that vanish or explode", "Checking your gradients"],
     "can": "Work out every gradient of a tiny network by hand.",
-    "try": "Write backpropagation for a two-layer network. Check it against small changes."
+    "try": "Write backpropagation for a two-layer network. Check it against small changes.",
+    "see": ["language-model/Training"]
   },
   {
     "id": "pytorch",
@@ -67,7 +72,8 @@
     "easy": "A model does not see letters or words. It sees numbered pieces of words, called tokens.",
     "learn": ["Letters, words and pieces", "Joining common pairs", "The vocabulary", "Why some languages need more tokens"],
     "can": "Split a sentence into tokens and explain the choice.",
-    "try": "Write a small tokeniser that joins the most common pair of letters ten times."
+    "try": "Write a small tokeniser that joins the most common pair of letters ten times.",
+    "see": ["language-model/Tokens"]
   },
   {
     "id": "embeddings",
@@ -77,7 +83,8 @@
     "easy": "Each token becomes a list of numbers. Tokens used in similar ways end up close together.",
     "learn": ["A vector for each token", "Nearness as meaning", "Position in the sentence", "Learned, not written by hand"],
     "can": "Find the closest words to a given word.",
-    "try": "Load free word vectors. Look for the ten nearest words to \"engine\"."
+    "try": "Load free word vectors. Look for the ten nearest words to \"engine\".",
+    "see": ["language-model/Word vectors", "language-model/Position"]
   },
   {
     "id": "attention",
@@ -87,7 +94,8 @@
     "easy": "To understand \"it\" in a sentence, you look back at the other words. Attention lets every token do that.",
     "learn": ["Query, key and value", "Scores into shares", "Not looking ahead", "Many heads"],
     "can": "Work through attention for three tokens with small numbers.",
-    "try": "Do attention for three tokens on paper. Then check it with code."
+    "try": "Do attention for three tokens on paper. Then check it with code.",
+    "see": ["language-model/Attention", "language-model/Many heads"]
   },
   {
     "id": "transformer",
@@ -97,7 +105,8 @@
     "easy": "Stack the same block many times: look around, then think. That is the shape of today's language models.",
     "learn": ["The block", "Shortcuts round each layer", "Normalising", "Counting the parameters"],
     "can": "Draw a transformer from memory and count its parameters.",
-    "try": "Read a short open-source GPT program. Write one sentence about each part."
+    "try": "Read a short open-source GPT program. Write one sentence about each part.",
+    "see": ["language-model/Rails and levelling", "language-model/Size and memory"]
   },
   {
     "id": "training-text",
@@ -117,7 +126,8 @@
     "easy": "Now the model reads millions of tokens and corrects itself after every batch.",
     "learn": ["The training run", "Learning rate over time", "Reading the loss curve", "Choosing from the next-token chances"],
     "can": "Read a loss curve and say what went wrong.",
-    "try": "Train a very small GPT on one book, on a free or home graphics card."
+    "try": "Train a very small GPT on one book, on a free or home graphics card.",
+    "see": ["language-model/Training", "language-model/Next word"]
   },
   {
     "id": "scaling",
@@ -127,7 +137,8 @@
     "easy": "Big models do not fit in one chip. The work is split, and the chips must keep talking to each other.",
     "learn": ["Splitting the data", "Splitting the model", "Size, data and compute", "Saving in case of a crash"],
     "can": "Estimate the compute for a model of a given size.",
-    "try": "Take a published model. Work out its memory from its number of parameters."
+    "try": "Take a published model. Work out its memory from its number of parameters.",
+    "see": ["language-model/Size and memory"]
   },
   {
     "id": "fine-tuning",
@@ -147,7 +158,8 @@
     "easy": "Every new token needs the whole model. Smart tricks remember old work and use smaller numbers.",
     "learn": ["Remembering earlier tokens", "Smaller number formats", "Serving many people at once", "Speed against quality"],
     "can": "Explain why the first token takes the longest.",
-    "try": "Run a small open model on your own computer in two sizes. Compare speed and answers."
+    "try": "Run a small open model on your own computer in two sizes. Compare speed and answers.",
+    "see": ["language-model/Size and memory"]
   },
   {
     "id": "retrieval",
@@ -167,7 +179,8 @@
     "easy": "One good answer proves nothing. Test with many questions it has not seen.",
     "learn": ["Test sets", "Tests that leaked into training", "People as judges", "Is the difference real?"],
     "can": "Compare two models and say how sure you are.",
-    "try": "Write 30 test questions before you change anything. Score the model before and after."
+    "try": "Write 30 test questions before you change anything. Score the model before and after.",
+    "see": ["language-model/Limits"]
   },
   {
     "id": "safe-ai",
@@ -177,6 +190,7 @@
     "easy": "A strong tool needs care. Know where it fails, who it could hurt and when a person must decide.",
     "learn": ["Made-up facts", "Unfair answers", "Private data", "Tricks that fool a model"],
     "can": "List the risks of your own helper and what you did about each.",
-    "try": "Try to make your own helper give a wrong answer. Write down what worked and fix it."
+    "try": "Try to make your own helper give a wrong answer. Write down what worked and fix it.",
+    "see": ["language-model/Limits"]
   }
 ]

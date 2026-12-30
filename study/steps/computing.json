@@ -37,7 +37,8 @@
     "easy": "Instead of adding numbers one by one, you hand the computer a whole block at once.",
     "learn": ["Arrays and their shapes", "Sums without loops", "Matrix multiplying", "Why shapes must match"],
     "can": "Multiply two tables of numbers and predict the shape of the answer.",
-    "try": "Time a loop over a million numbers against one NumPy line."
+    "try": "Time a loop over a million numbers against one NumPy line.",
+    "see": ["language-model/Attention"]
   },
   {
     "id": "algorithms",
@@ -77,7 +78,8 @@
     "easy": "Everything in a computer is made of switches that are on or off. Text, pictures and sound are all long rows of 0 and 1.",
     "learn": ["Binary numbers", "Letters as numbers", "Memory and storage", "How a computer rounds decimals"],
     "can": "Write your name in binary.",
-    "try": "Find the code number of each letter in your name and turn it into 0s and 1s."
+    "try": "Find the code number of each letter in your name and turn it into 0s and 1s.",
+    "see": ["language-model/Size and memory", "language-model/Tokens"]
   },
   {
     "id": "services",

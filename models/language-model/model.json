@@ -1,0 +1,11 @@
+{
+  "title": "Inside a language model",
+  "subject": "AI and LLMs",
+  "shelf": "Language models",
+  "summary": "Build a small working language model from more than 600 pieces, type to it, watch it look back at your words, and teach it something new.",
+  "color": "#a99cff",
+  "device": "Best on a computer with a mouse",
+  "added": "2026-12-30T22:00",
+  "topics": ["Tokens", "Word vectors", "Position", "Attention", "Many heads", "Feed-forward", "Rails and levelling", "Next word", "Training", "Size and memory", "Limits"],
+  "also": ["LLM", "Transformer", "GPT", "Chatbot", "Neural network", "AI"]
+}

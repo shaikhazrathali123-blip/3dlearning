@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Language Model Lab</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23070910'/><g fill='%23a99cff'><rect x='6' y='22' width='20' height='4'/><rect x='6' y='14' width='20' height='4' opacity='.7'/><rect x='6' y='6' width='20' height='4' opacity='.45'/></g></svg>">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+<canvas id="scene" aria-label="3D language model. Drag to turn, scroll to zoom, click a part to read about it."></canvas>
+<div id="labels" aria-hidden="true"></div>
+
+<header>
+  <h1>Language Model Lab</h1>
+  <nav id="views" aria-label="3D view">
+    <button data-view="build">Build</button><button data-view="strip">Strip down</button><button data-view="whole">Whole machine</button><button data-view="run">Run</button><button data-view="look">Attention</button><button data-view="train">Train</button>
+  </nav>
+  <div id="tools"><button id="xray" aria-pressed="false" title="See through the frames (X)">X-ray</button><button id="cam" aria-pressed="true" title="Move the camera to each new part (C)">Auto camera</button><button id="mute" aria-pressed="true" title="Sounds (M)">Sounds</button><button id="restart" title="Go back to the base">Restart</button></div>
+  <label id="explodeBox">Take apart <input id="explode" type="range" min="0" max="1" step="0.005" value="0"></label>
+</header>
+
+<aside id="design" aria-label="Settings">
+  <h2>Settings</h2>
+  <label class="pick">Text to try <select id="examples"></select></label>
+  <div id="main"></div>
+  <h3>Switch parts off</h3><div id="heads"></div>
+  <details><summary>Plan a bigger one</summary><div class="seg" id="plans" role="group" aria-label="Known models"></div><div id="fine"></div><dl id="plan"></dl></details>
+  <button id="reset">Reset settings</button>
+</aside>
+
+<aside id="learn" aria-label="Lessons"><nav id="topics" aria-label="Lesson"></nav><div id="level" class="seg" role="group" aria-label="How hard"><button data-easy="" aria-pressed="true">Full lesson</button><button data-easy="1" aria-pressed="false">Easy</button></div><div id="lesson" tabindex="0"></div></aside>
+
+<section id="card" hidden aria-live="polite"><button id="shut" aria-label="Close">×</button><h2></h2><p class="mat"></p><p class="does"></p><dl></dl><details id="simple"><summary>Easy explanation</summary><div class="easy"></div></details><details id="worked"><summary>Worked numbers</summary><div></div></details><div><button id="alone" aria-pressed="false">Show alone</button><button id="why">See the maths</button></div></section>
+
+<section id="desk" hidden>
+  <input id="text" autocomplete="off" spellcheck="false" maxlength="400" aria-label="Your text">
+  <div id="chips" role="group" aria-label="Tokens"></div>
+  <div data-for="run" class="row"><button id="up" class="go">Next floor</button><button id="play">Run through</button><button id="add">Add next word</button><button id="ten">Write 10</button></div>
+  <div data-for="look" class="row"><div class="seg" id="layers" role="group" aria-label="Layer"></div><div class="seg" id="headSeg" role="group" aria-label="Head"></div></div>
+  <div data-for="train" class="row"><button id="teach" class="go">Teach one step</button><button id="teach10">Teach 10 steps</button><button id="slopes" aria-pressed="false">Show slopes</button><button id="forget">Undo teaching</button></div>
+  <p id="step" aria-live="polite"></p>
+</section>
+
+<svg id="lines" aria-hidden="true"><polyline id="leader"/><circle id="leaderDot" r="5"/></svg><div id="callout" hidden></div><div id="tip" hidden></div>
+<svg id="gauge" viewBox="-80 -80 160 160" hidden aria-hidden="true"><circle r="58" class="track" pathLength="100"/><circle r="58" class="fill" pathLength="100"/><g class="ticks"></g><text y="2" class="num">0</text><text y="19" class="unit"></text></svg>
+<aside id="stages" aria-label="Build stages"><div id="total"><b>0%</b><span></span></div><ol></ol></aside>
+<aside id="info" aria-live="polite"><div class="scroller">
+  <img id="shot" alt=""><p id="state"></p><h2></h2><p class="mat"></p>
+  <div id="tabs" class="seg" role="group" aria-label="Part details"><button data-tab="part">Part</button><button data-tab="eng">Engineering</button><button data-tab="easy">Easy</button></div>
+  <div id="partBody"><p class="does"></p><div id="easyBody" class="easy" hidden></div><p id="fit"></p><dl></dl></div><div id="engBody"></div>
+  <button id="lessonGo">Open the lesson</button></div><button id="auto" class="go"></button>
+</aside>
+<footer id="tray" aria-label="Parts in this stage"></footer>
+<div id="toast" role="status"></div><div id="banner" aria-hidden="true"><b></b><span></span></div>
+
+<footer id="results" aria-label="Key results"></footer>
+<nav id="sheet" aria-label="Panel"><button data-sheet="learn" aria-pressed="true">Learn</button><button data-sheet="design" aria-pressed="false">Settings</button></nav>
+<main id="intro"><div><h2>Inside a language model</h2><p id="lede"></p><div><button id="begin" class="go">Start the build</button><button id="again" hidden>Start again from the base</button><button id="explore">Explore and run the finished machine</button></div></div></main>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

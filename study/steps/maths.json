@@ -77,7 +77,8 @@
     "easy": "On a hillside the ground slopes differently each way you face. The gradient points straight uphill.",
     "learn": ["Partial derivatives", "The gradient as a vector", "The chain rule with many steps"],
     "can": "Find which of three settings changes the result most.",
-    "try": "Draw a contour map of a hill. Add arrows that point straight uphill."
+    "try": "Draw a contour map of a hill. Add arrows that point straight uphill.",
+    "see": ["language-model/Training"]
   },
   {
     "id": "differential-equations",
@@ -107,7 +108,8 @@
     "easy": "To find the lowest point in fog, feel the slope and step downhill. Many design problems are solved that way.",
     "learn": ["What to make smallest or largest", "Limits you must keep", "Walking downhill", "Getting stuck in a dip"],
     "can": "Pick the best design when two wishes pull against each other.",
-    "try": "Fold a sheet of card into an open box. Find the cut size that gives the most volume."
+    "try": "Fold a sheet of card into an open box. Find the cut size that gives the most volume.",
+    "see": ["language-model/Training"]
   },
   {
     "id": "vectors",
@@ -117,7 +119,8 @@
     "easy": "A vector is an arrow. It has a size and a direction, like wind or a push.",
     "learn": ["Adding arrows", "Splitting an arrow into parts", "The dot product", "Vectors as lists of numbers"],
     "can": "Add two forces and find the total push.",
-    "try": "Pull a book with two strings at an angle. Predict where it goes, then test it."
+    "try": "Pull a book with two strings at an angle. Predict where it goes, then test it.",
+    "see": ["language-model/Word vectors"]
   },
   {
     "id": "matrices",
@@ -127,7 +130,8 @@
     "easy": "A matrix is a table of numbers that turns one list into another. It can turn, stretch or mix.",
     "learn": ["Multiplying a matrix and a vector", "Multiplying two matrices", "Solving many equations at once", "Rotation"],
     "can": "Rotate a shape by multiplying its corners by a matrix.",
-    "try": "Draw a triangle on squared paper. Turn it by 90 degrees with a matrix."
+    "try": "Draw a triangle on squared paper. Turn it by 90 degrees with a matrix.",
+    "see": ["language-model/Attention"]
   },
   {
     "id": "data-spread",
@@ -147,6 +151,7 @@
     "easy": "Chance puts a number on \"maybe\", from 0 for never to 1 for always.",
     "learn": ["Counting outcomes", "Chance when you already know something", "Distributions", "Choosing at random by weight"],
     "can": "Work out the chance of the next letter after \"q\".",
-    "try": "Count which letter follows \"t\" on one page of a book. Turn the counts into chances."
+    "try": "Count which letter follows \"t\" on one page of a book. Turn the counts into chances.",
+    "see": ["language-model/Next word"]
   }
 ]
