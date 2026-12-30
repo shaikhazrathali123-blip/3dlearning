@@ -1,4 +1,4 @@
-// npm run new-model                                              shows every subject and shelf, and what is on them
+// npm run new-model                                              shows every topic and shelf, and what is on them
 // npm run new-model -- f1-car "F1 car" "Mechanics" "Cars"        starts a new model there
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -14,14 +14,14 @@ if (!slug) {
     console.log(`\n${s.name}`);
     for (const x of s.shelves) { const on = models.filter((m) => m.subject === s.name && m.shelf === x).map((m) => m.title); console.log(`  ${x}${on.length ? `: ${on.join(', ')}` : ''}`); }
   }
-  console.log('\nStart a model: npm run new-model -- f1-car "F1 car" "Mechanics" "Cars"\nAdd or rename a subject or shelf: edit library.json');
+  console.log('\nStart a model: npm run new-model -- f1-car "F1 car" "Mechanics" "Cars"\nAdd a topic:   npm run new-topic -- "Maths" "Numbers, shapes and patterns" "Shapes" "Graphs"\nAdd a shelf:   npm run new-topic -- "Space" "Telescopes"\nRename, reorder or recolour: edit library.json');
   process.exit(0);
 }
-if (!title || !subject || !shelf) fail('Use: npm run new-model -- f1-car "F1 car" "Mechanics" "Cars"\nRun npm run new-model on its own to see every subject and shelf.');
+if (!title || !subject || !shelf) fail('Use: npm run new-model -- f1-car "F1 car" "Mechanics" "Cars"\nRun npm run new-model on its own to see every topic and shelf.');
 if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(slug)) fail(`"${slug}" is the web address, so use small letters, numbers and dashes, like f1-car`);
 const same = (a) => (b) => a.toLowerCase() === b.toLowerCase();
-const s = plan.find((x) => same(subject)(x.name)); if (!s) fail(`There is no subject "${subject}". Use one of: ${plan.map((x) => x.name).join(', ')}.\nOr add it to library.json first.`);
-const place = s.shelves.find(same(shelf)); if (!place) fail(`${s.name} has no shelf "${shelf}". Use one of: ${s.shelves.join(', ')}.\nOr add it to library.json first.`);
+const s = plan.find((x) => same(subject)(x.name)); if (!s) fail(`There is no topic "${subject}". Use one of: ${plan.map((x) => x.name).join(', ')}.\nOr add it: npm run new-topic -- "${subject}" "One line about it" "${shelf}"`);
+const place = s.shelves.find(same(shelf)); if (!place) fail(`${s.name} has no shelf "${shelf}". Use one of: ${s.shelves.join(', ')}.\nOr add it: npm run new-topic -- "${s.name}" "${shelf}"`);
 const dir = join(root, 'models', slug);
 if (existsSync(dir)) fail(`models/${slug} already exists`);
 

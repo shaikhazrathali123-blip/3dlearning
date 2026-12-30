@@ -13,11 +13,11 @@ function Found({ q }) {
   const { found, broken } = useResults(q);
   if (broken) return <p className="none">Search could not load. Check your connection and reload the page.</p>;
   if (!found) return q ? null : <p className="none">Type a word in the box above, like rocket or battery.</p>;
-  if (!found.length) return <p className="none">Nothing found. Try a shorter or simpler word, or <Link href="/">look through the subjects</Link>.</p>;
+  if (!found.length) return <p className="none">Nothing found. Try a shorter or simpler word, or <Link href="/#topics">look through the topics</Link>.</p>;
   const of = (...kinds) => found.filter((x) => kinds.includes(x.kind)), places = of('subject', 'shelf'), models = of('model'), lessons = of('lesson');
   const list = (name, items) => items.length > 0 && <section className="shelf"><h2>{name}</h2><ul className="hits">{items.map((x) => <li key={x.href}><Link href={x.href} style={{ '--own': x.color }}><Hit x={x} /></Link></li>)}</ul></section>;
   return <>
-    {list('Subjects and shelves', places)}
+    {list('Topics and shelves', places)}
     {models.length > 0 && <section className="shelf"><h2>Models</h2><ul className="cards">{models.map((x) => <li key={x.slug}><Card m={x} /></li>)}</ul></section>}
     {list('Lessons', lessons)}
   </>;

@@ -1,7 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { existsSync } from 'node:fs';
-import { listModels, listSubjects, readPlan, searchIndex, slugify } from '../lib/models.js';
+import { execFileSync } from 'node:child_process';
+import { copyFileSync, existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { listHall, listModels, listSubjects, readPlan, searchIndex, slugify } from '../lib/models.js';
+import { layout, wrap } from '../components/hall.js';
 import { search, slips } from '../lib/search.js';
 
 test('every model has valid details, a page and a cover', () => {
@@ -24,6 +28,23 @@ test('the lesson names that search links to are the lesson names in the model', 
     const file = `models/${m.slug}/src/lessons.js`;
     if (existsSync(file)) assert.deepEqual(m.topics, (await import(`../${file}`)).LESSONS.map((l) => l.name), m.slug);
   }
+});
+
+test('the 3D library has a place for every topic, and each featured model is on a shelf that shows', () => {
+  const hall = listHall(); assert.deepEqual(hall.map((t) => t.name).sort(), readPlan().map((s) => s.name).sort());
+  for (const t of hall) { assert.equal(t.shelves.reduce((n, s) => n + s.count, 0), t.count, t.name); if (t.first) assert.ok(layout(t).some((s) => s.models.some((m) => m.slug === t.first.slug)), t.name); }
+  const many = { first: { slug: 'x' }, shelves: Array.from({ length: 9 }, (_, i) => ({ name: `S${i}`, slug: `s${i}`, count: i === 8 ? 1 : 0, models: i === 8 ? [{ slug: 'x' }] : [] })) }, shown = layout(many);
+  assert.equal(shown.length, 6); assert.equal(shown[0].name, 'S8'); assert.equal(shown[5].name, '4 more shelves'); assert.equal(new Set(shown.map((s) => `${s.x} ${s.y}`)).size, 6);
+  assert.deepEqual([-1, 0, 11, -12].map((k) => wrap(k, 11)), [10, 0, 0, 10]);
+});
+test('new-topic adds many topics in colours that work, and adds shelves to old ones', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'plan-')), file = join(dir, 'library.json'); copyFileSync('library.json', file);
+  const run = (...a) => execFileSync(process.execPath, ['scripts/new-topic.mjs', ...a], { env: { ...process.env, LIBRARY_FILE: file }, stdio: 'pipe' });
+  const before = readPlan().length, spare = `Shelf ${Date.now()}`;
+  for (let i = 0; i < 12; i++) run(`Trial topic ${i}`, 'A line', 'One', 'Two'); // each run reads the plan again, so a bad colour would stop the next
+  run(readPlan()[0].name, spare); assert.throws(() => run(readPlan()[0].name, spare)); assert.throws(() => run('Only a name'));
+  const after = JSON.parse(readFileSync(file)); assert.equal(after.length, before + 12); assert.ok(after[0].shelves.includes(spare)); assert.equal(new Set(after.map((t) => t.color)).size, after.length);
+  rmSync(dir, { recursive: true });
 });
 
 const first = (q) => search(searchIndex(), q)[0];

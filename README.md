@@ -8,16 +8,23 @@ One website for many interactive 3D models. Every folder in `models/` is one mod
 
 ## How it is organised
 
-Library, subject, shelf, model, lesson. For example: Chemistry, Chemical plants, Ammonia plant, Equilibrium.
+Library, topic, shelf, model, lesson. For example: Chemistry, Chemical plants, Ammonia plant, Equilibrium.
 
-`library.json` is the plan. It lists every subject with its colour and its shelves, in the order they appear. Subjects and shelves without a model stay hidden, so you can plan far ahead. To add, rename or reorder one, edit that file. If you rename one, change it in its models too: `npm test` tells you which.
+`library.json` is the plan. It lists every topic (called `subject` in the files) with its colour and its shelves. The home page is a round 3D library built from it: each topic is a bay with an archway and shelves. Topics with models come first, then the planned ones, shown with empty shelves.
+
+## Add a topic
+
+    npm run new-topic -- "Maths" "Numbers, shapes and patterns" "Shapes" "Graphs"    # name, one line, then its shelves
+    npm run new-topic -- "Space" "Telescopes"                                        # another shelf for an old topic
+
+That is all: the library gets a new bay, with a colour of its own. Add as many as you like, because only the five nearest bays are ever drawn. To rename, reorder or recolour, edit `library.json`. If you rename one, change it in its models too: `npm test` tells you which.
 
 ## Add a model
 
-    npm run new-model                                          # shows all subjects and shelves
+    npm run new-model                                          # shows all topics and shelves
     npm run new-model -- f1-car "F1 car" "Mechanics" "Cars"    # starts a model on a shelf
 
-That makes `models/f1-car` with a working starter: turn the model, click a part, read about it. The home page, the subject page and search pick it up without any other change.
+That makes `models/f1-car` with a working starter: turn the model, click a part, read about it. The home page, the topic page and search pick it up without any other change.
 
 | File in `models/f1-car/` | What to put there |
 |---|---|
@@ -33,7 +40,7 @@ That makes `models/f1-car` with a working starter: turn the model, click a part,
 | `added` | Date. The newest models come first on the home page |
 | `topics` | Names of its lessons. Search links straight to each one |
 | `also` | Other words people may search for, like "Haber process" |
-| `color` | Optional. Without it the model takes the colour of its subject |
+| `color` | Optional. Without it the model takes the colour of its topic |
 | `device` | Optional note, like "Best on a computer with a mouse" |
 
 To remove a model, delete its folder.
@@ -48,7 +55,7 @@ A model can also be a full app of its own, like `models/engine`: change `index.h
 
 ### On the home page
 
-The newest model floats in a giant gateway, and its colour lights the whole place. Pointing at a subject shows that subject's newest model. "Take it apart" moves every separate object in the 3D file outward, so keep parts as separate objects in Blender.
+The newest model of a topic floats in its archway, and picking one from a shelf puts that one there. A shelf shows its three newest models, and its name leads to all of them. A bay has room for six shelves; when a topic has more, the last place says how many and leads to the topic's page. "Take it apart" moves every separate object in the 3D file outward, so keep parts as separate objects in Blender.
 
 If `model.glb` is large, or the model is a full app, add a lighter `public/holo.glb` (about 1 MB) and the home page uses that. A part can carry a custom property `away: [x, y, z]` to choose where it moves. `models/engine/blender/make_holo.mjs` does both.
 
@@ -56,12 +63,13 @@ If `model.glb` is large, or the model is a full app, add a lighter `public/holo.
 
 | Path | What it does |
 |---|---|
-| `library.json` | The plan of subjects and shelves |
-| `app/`, `components/` | Home, subject, search and model pages |
-| `components/stage.js` | The 3D scene on the home page |
+| `library.json` | The plan of topics and shelves |
+| `app/`, `components/` | Home, topic, search and model pages |
+| `components/stage.js` | The 3D scene on the home page: camera, light, and the model in the archway |
+| `components/hall.js` | The bays and shelves of the 3D library |
 | `lib/models.js` | Reads and checks `library.json` and `models/` |
 | `lib/search.js` | Search, with forgiveness for typing mistakes |
-| `public/gate.webp` | The gateway as a grey picture. Each page tints it with the subject's colour |
+| `public/gate.webp` | The gateway as a grey picture. Each page tints it with the topic's colour |
 | `scripts/` | Builds each model into `public/play/`, with small pictures in `public/thumbs/` (generated, do not edit) |
 | `template/` | What a new model starts from |
 

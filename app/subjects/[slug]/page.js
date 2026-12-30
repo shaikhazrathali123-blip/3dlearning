@@ -41,7 +41,7 @@ export default async function SubjectPage({ params }) {
             )) : <ul className="cards">{x.models.map((m) => <li key={m.slug}><Card m={brief(m)} /></li>)}</ul>}
           </section>
         ))}
-        {others.length > 0 && <section className="shelf"><h2>Other subjects</h2><Doors doors={others} /></section>}
+        {others.length > 0 && <section className="shelf"><h2>Other topics</h2><Doors doors={others} /></section>}
       </main>
     </div>
   );
