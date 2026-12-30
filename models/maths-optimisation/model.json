@@ -1,0 +1,25 @@
+{
+  "title": "Finding the best answer",
+  "subject": "Maths",
+  "shelf": "Calculus",
+  "summary": "Fold the best box, stay inside the limits, walk downhill in fog, and roll out of a dip.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:49",
+  "order": 11,
+  "shared": "maths",
+  "hero": "Walking downhill",
+  "topics": [
+    "What to make best",
+    "Limits you must keep",
+    "Walking downhill",
+    "Stuck in a dip"
+  ],
+  "also": [
+    "optimization",
+    "minimum",
+    "maximum",
+    "gradient descent",
+    "constraint",
+    "momentum"
+  ]
+}

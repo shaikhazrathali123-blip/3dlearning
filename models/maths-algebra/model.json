@@ -1,0 +1,23 @@
+{
+  "title": "Algebra and equations",
+  "subject": "Maths",
+  "shelf": "Numbers and algebra",
+  "summary": "Work with letters, turn formulas round, balance the scales to find the unknown, and see where two lines cross.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:58",
+  "order": 2,
+  "shared": "maths",
+  "hero": "One unknown",
+  "topics": [
+    "Letters for numbers",
+    "Turning a formula round",
+    "One unknown",
+    "Two equations together"
+  ],
+  "also": [
+    "variable",
+    "unknown",
+    "solve",
+    "formula"
+  ]
+}

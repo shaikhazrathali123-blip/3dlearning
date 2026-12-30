@@ -1,0 +1,24 @@
+{
+  "title": "Adding up change",
+  "subject": "Maths",
+  "shelf": "Calculus",
+  "summary": "Fill the area under a curve with bars, undo a derivative, stretch a spring and let the computer add it up.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:53",
+  "order": 7,
+  "shared": "maths",
+  "hero": "Area under a curve",
+  "topics": [
+    "Area under a curve",
+    "Undoing a derivative",
+    "Work from a changing force",
+    "Doing it by computer"
+  ],
+  "also": [
+    "integral",
+    "integration",
+    "area",
+    "energy",
+    "calculus"
+  ]
+}

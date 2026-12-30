@@ -1,0 +1,24 @@
+{
+  "title": "Equations of change",
+  "subject": "Maths",
+  "shelf": "Calculus",
+  "summary": "Watch tea cool, a mass bounce on a spring, a population fill its island, and foxes chase rabbits.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:51",
+  "order": 9,
+  "shared": "maths",
+  "hero": "A mass on a spring",
+  "topics": [
+    "Growth and cooling",
+    "A mass on a spring",
+    "Starting conditions",
+    "Systems of equations"
+  ],
+  "also": [
+    "ode",
+    "oscillation",
+    "damping",
+    "logistic",
+    "predator prey"
+  ]
+}

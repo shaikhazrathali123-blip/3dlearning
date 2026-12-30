@@ -61,7 +61,7 @@ test('every study plan is in order, complete, and joins several topics', () => {
 });
 test('search finds plans and study steps, and models still come first', () => {
   const top = (q) => { const x = search(fullIndex(), q)[0]; return `${x?.kind} ${x?.title}`; };
-  for (const [q, want] of [['f1 car', 'plan Build an F1-style racing car'], ['language model', 'model Inside a language model'], ['build your own language model', 'plan Build your own language model'], ['attention', 'lesson Attention'], ['matrices', 'step Matrices'], ['maths', 'subject Maths'], ['drone', 'model Drone'], ['car engine', 'model Car engine'], ['equilibrium', 'lesson Equilibrium']]) assert.equal(top(q), want, q);
+  for (const [q, want] of [['f1 car', 'plan Build an F1-style racing car'], ['language model', 'model Inside a language model'], ['build your own language model', 'plan Build your own language model'], ['attention', 'lesson Attention'], ['matrices', 'model Matrices'], ['pythagoras', 'lesson Pythagoras'], ['maths', 'subject Maths'], ['drone', 'model Drone'], ['car engine', 'model Car engine'], ['equilibrium', 'lesson Equilibrium']]) assert.equal(top(q), want, q);
 });
 test('new-plan collects what the last steps need, in an order that works', () => {
   const dir = mkdtempSync(join(tmpdir(), 'study-')); cpSync('study', dir, { recursive: true }); const env = { ...process.env, STUDY_DIR: dir };

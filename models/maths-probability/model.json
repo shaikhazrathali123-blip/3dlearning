@@ -1,0 +1,25 @@
+{
+  "title": "Chance",
+  "subject": "Maths",
+  "shelf": "Chance and data",
+  "summary": "Roll every pair of dice, test a test, drop balls through pins, and spin a weighted wheel.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:45",
+  "order": 15,
+  "shared": "maths",
+  "hero": "Distributions",
+  "topics": [
+    "Counting outcomes",
+    "Chance when you already know something",
+    "Distributions",
+    "Choosing by weight"
+  ],
+  "also": [
+    "probability",
+    "dice",
+    "bayes",
+    "normal distribution",
+    "binomial",
+    "random"
+  ]
+}

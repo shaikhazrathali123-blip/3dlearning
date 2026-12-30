@@ -1,0 +1,24 @@
+{
+  "title": "Rates of change",
+  "subject": "Maths",
+  "shelf": "Calculus",
+  "summary": "Zoom in on a slope, grow a cube, find the speed that needs the least power, and throw a ball.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:54",
+  "order": 6,
+  "shared": "maths",
+  "hero": "Rules for derivatives",
+  "topics": [
+    "Slope at a point",
+    "Rules for derivatives",
+    "Highest and lowest points",
+    "Speed and acceleration"
+  ],
+  "also": [
+    "derivative",
+    "differentiation",
+    "tangent",
+    "velocity",
+    "calculus"
+  ]
+}

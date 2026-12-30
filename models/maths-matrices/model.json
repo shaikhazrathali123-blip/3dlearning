@@ -1,0 +1,25 @@
+{
+  "title": "Matrices",
+  "subject": "Maths",
+  "shelf": "Vectors and matrices",
+  "summary": "Bend a whole grid with four numbers, do two moves in a row, find where three planes meet, and turn a shape in space.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:47",
+  "order": 13,
+  "shared": "maths",
+  "hero": "Many equations at once",
+  "topics": [
+    "Matrix times vector",
+    "Multiplying two matrices",
+    "Many equations at once",
+    "Rotation"
+  ],
+  "also": [
+    "matrix",
+    "linear algebra",
+    "rotation",
+    "transform",
+    "determinant",
+    "linear equations"
+  ]
+}

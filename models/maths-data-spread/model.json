@@ -1,0 +1,25 @@
+{
+  "title": "Averages and spread",
+  "subject": "Maths",
+  "shelf": "Chance and data",
+  "summary": "Balance data on a seesaw, measure how far it spreads, sort it into bars, and ask if two results really differ.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:46",
+  "order": 14,
+  "shared": "maths",
+  "hero": "Mean and median",
+  "topics": [
+    "Mean and median",
+    "Spread and standard deviation",
+    "Plotting data",
+    "Errors in measurements"
+  ],
+  "also": [
+    "statistics",
+    "average",
+    "median",
+    "standard deviation",
+    "histogram",
+    "error"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Numbers and units",
+  "subject": "Maths",
+  "shelf": "Numbers and algebra",
+  "summary": "Cut a cake into percentages, fill a cube with water, race a car for one second and zoom in on a number line.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:59",
+  "order": 1,
+  "shared": "maths",
+  "hero": "Fractions and percentages",
+  "topics": [
+    "Fractions and percentages",
+    "Metres, kilograms and seconds",
+    "Changing units",
+    "Rounding"
+  ],
+  "also": [
+    "percent",
+    "decimal",
+    "kilogram",
+    "estimate"
+  ]
+}

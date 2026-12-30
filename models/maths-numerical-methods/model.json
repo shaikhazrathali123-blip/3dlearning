@@ -1,0 +1,25 @@
+{
+  "title": "Solving equations by computer",
+  "subject": "Maths",
+  "shelf": "Calculus",
+  "summary": "Take small steps through a fall, see errors shrink, hunt a zero with tangents, and check a result.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:50",
+  "order": 10,
+  "shared": "maths",
+  "hero": "Checking a result",
+  "topics": [
+    "Small steps in time",
+    "How errors grow",
+    "Finding zero",
+    "Checking a result"
+  ],
+  "also": [
+    "numerical",
+    "simulation",
+    "euler",
+    "runge-kutta",
+    "newton method",
+    "step size"
+  ]
+}

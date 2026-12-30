@@ -1,5 +1,5 @@
 // Turns each models/<name> folder into a ready-to-run page in public/play/<name>. Unchanged models are skipped.
-import { existsSync, mkdirSync, readdirSync, rmSync, statSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
@@ -13,11 +13,14 @@ const newest = (path) => {
   return s.isDirectory() ? Math.max(s.mtimeMs, ...readdirSync(path).filter((n) => !IGNORE.has(n)).map((n) => newest(join(path, n)))) : s.mtimeMs;
 };
 
+/** The folders in shared/ that a model uses: model.json says "shared": "maths". */
+export const sharedOf = (slug) => { const { shared } = JSON.parse(readFileSync(join(MODELS, slug, 'model.json'), 'utf8')); return shared ? join(ROOT, 'shared', shared) : null; };
+
 export async function buildModel(slug) {
   mkdirSync(THUMBS, { recursive: true }); await makeThumb(slug);
   const root = join(MODELS, slug), outDir = join(OUT, slug), page = join(outDir, 'index.html');
   if (!existsSync(join(root, 'index.html'))) throw new Error(`models/${slug} has no index.html`);
-  if (existsSync(page) && statSync(page).mtimeMs > Math.max(newest(root), statSync(join(ROOT, 'package-lock.json')).mtimeMs)) return;
+  if (existsSync(page) && statSync(page).mtimeMs > Math.max(newest(root), sharedOf(slug) ? newest(sharedOf(slug)) : 0, statSync(join(ROOT, 'package-lock.json')).mtimeMs)) return;
   await build({ root, base: './', configFile: false, logLevel: 'warn', worker: { format: 'es' }, build: { outDir, emptyOutDir: true, chunkSizeWarningLimit: 3000 } });
   console.log(`Built model: ${slug}`);
 }

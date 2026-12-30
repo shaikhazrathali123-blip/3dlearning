@@ -1,0 +1,23 @@
+{
+  "title": "Slopes in many directions",
+  "subject": "Maths",
+  "shelf": "Calculus",
+  "summary": "Slice a landscape, find the way straight uphill, and follow a change through linked wheels.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:52",
+  "order": 8,
+  "shared": "maths",
+  "hero": "The gradient",
+  "topics": [
+    "Partial derivatives",
+    "The gradient",
+    "The chain rule"
+  ],
+  "also": [
+    "partial derivative",
+    "gradient",
+    "chain rule",
+    "backpropagation",
+    "contour"
+  ]
+}

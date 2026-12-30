@@ -1,0 +1,24 @@
+{
+  "title": "Vectors",
+  "subject": "Maths",
+  "shelf": "Vectors and matrices",
+  "summary": "Add arrows, split a push into parts, cast a shadow with the dot product, and measure an arrow in space.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:48",
+  "order": 12,
+  "shared": "maths",
+  "hero": "Vectors as lists of numbers",
+  "topics": [
+    "Adding arrows",
+    "Splitting an arrow into parts",
+    "Dot product",
+    "Vectors as lists of numbers"
+  ],
+  "also": [
+    "vector",
+    "force",
+    "components",
+    "dot product",
+    "length"
+  ]
+}

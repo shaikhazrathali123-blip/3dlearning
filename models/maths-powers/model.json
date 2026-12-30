@@ -1,0 +1,24 @@
+{
+  "title": "Powers and logarithms",
+  "subject": "Maths",
+  "shelf": "Numbers and algebra",
+  "summary": "Double blocks, travel from an atom to the Sun, count the steps backwards, and watch things grow and fade.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:57",
+  "order": 3,
+  "shared": "maths",
+  "hero": "Rules of powers",
+  "topics": [
+    "Rules of powers",
+    "Very big and very small",
+    "Logarithms",
+    "Growth and decay"
+  ],
+  "also": [
+    "exponent",
+    "log",
+    "half-life",
+    "exponential",
+    "scientific notation"
+  ]
+}

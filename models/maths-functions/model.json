@@ -1,0 +1,24 @@
+{
+  "title": "Functions and graphs",
+  "subject": "Maths",
+  "shelf": "Functions and graphs",
+  "summary": "Build straight lines from stairs, bend and move curves, read the story of a car drive, and turn a wheel into a wave.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:55",
+  "order": 5,
+  "shared": "maths",
+  "hero": "Sine waves",
+  "topics": [
+    "Straight lines and slope",
+    "Curves and their shapes",
+    "Reading a graph",
+    "Sine waves"
+  ],
+  "also": [
+    "parabola",
+    "quadratic",
+    "slope",
+    "wave",
+    "frequency"
+  ]
+}

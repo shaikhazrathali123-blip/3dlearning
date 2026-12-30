@@ -7,7 +7,8 @@
     "easy": "Every measurement is a number and a unit. \"300\" means nothing until you say kilometres per hour.",
     "learn": ["Fractions, decimals and percentages", "Metres, kilograms and seconds", "Changing units, like km/h to m/s", "Rounding and sensible answers"],
     "can": "Change 300 km/h into metres per second, and say if the answer makes sense.",
-    "try": "Measure a room in centimetres. Work out its area in square metres."
+    "try": "Measure a room in centimetres. Work out its area in square metres.",
+    "see": ["maths-numbers/Fractions and percentages", "maths-numbers/Metres, kilograms and seconds", "maths-numbers/Changing units", "maths-numbers/Rounding"]
   },
   {
     "id": "algebra",
@@ -17,7 +18,8 @@
     "easy": "A letter stands for a number you do not know yet. An equation is a balance: do the same to both sides.",
     "learn": ["Using letters for numbers", "Rearranging a formula", "Solving for one unknown", "Two equations together"],
     "can": "Turn v = d / t round to find the time.",
-    "try": "Take any formula with three letters. Rearrange it to find each letter in turn."
+    "try": "Take any formula with three letters. Rearrange it to find each letter in turn.",
+    "see": ["maths-algebra/Letters for numbers", "maths-algebra/Turning a formula round", "maths-algebra/One unknown", "maths-algebra/Two equations together"]
   },
   {
     "id": "powers",
@@ -27,7 +29,8 @@
     "easy": "Powers are repeated multiplying. A logarithm asks the question backwards: how many times did I multiply?",
     "learn": ["Rules of powers", "Very big and very small numbers", "Logarithms", "Growth and decay"],
     "can": "Use a logarithm to find how many doublings turn 1 into 1000.",
-    "try": "Fold a sheet of paper as often as you can. Work out how thick 40 folds would be."
+    "try": "Fold a sheet of paper as often as you can. Work out how thick 40 folds would be.",
+    "see": ["maths-powers/Rules of powers", "maths-powers/Very big and very small", "maths-powers/Logarithms", "maths-powers/Growth and decay"]
   },
   {
     "id": "triangles",
@@ -37,7 +40,8 @@
     "easy": "Any slope, corner or wing can be cut into triangles. Know a little about a triangle and you can find the rest.",
     "learn": ["Area and volume", "Pythagoras", "Sine, cosine and tangent", "Degrees and radians"],
     "can": "Find the height of a building from its shadow.",
-    "try": "Measure a tree using only its shadow and a stick."
+    "try": "Measure a tree using only its shadow and a stick.",
+    "see": ["maths-triangles/Area and volume", "maths-triangles/Pythagoras", "maths-triangles/Sine, cosine and tangent", "maths-triangles/Degrees and radians"]
   },
   {
     "id": "functions",
@@ -47,7 +51,8 @@
     "easy": "A function is a machine: a number goes in, one number comes out. A graph is a picture of everything it can do.",
     "learn": ["Straight lines and slope", "Curves and their shapes", "Reading a graph", "Sine waves"],
     "can": "Look at a graph of speed and say when a car was braking.",
-    "try": "Record the temperature of a cup of tea each minute. Plot it and describe the curve."
+    "try": "Record the temperature of a cup of tea each minute. Plot it and describe the curve.",
+    "see": ["maths-functions/Straight lines and slope", "maths-functions/Curves and their shapes", "maths-functions/Reading a graph", "maths-functions/Sine waves"]
   },
   {
     "id": "derivatives",
@@ -57,7 +62,8 @@
     "easy": "A speedometer shows how fast your position is changing right now. That is a derivative.",
     "learn": ["Slope of a curve at a point", "Rules for derivatives", "Highest and lowest points", "Speed and acceleration"],
     "can": "Find the speed at which a design uses the least power.",
-    "try": "Film a rolling ball beside a ruler. Work out its speed at three moments."
+    "try": "Film a rolling ball beside a ruler. Work out its speed at three moments.",
+    "see": ["maths-derivatives/Slope at a point", "maths-derivatives/Rules for derivatives", "maths-derivatives/Highest and lowest points", "maths-derivatives/Speed and acceleration"]
   },
   {
     "id": "integrals",
@@ -67,7 +73,8 @@
     "easy": "If you know the speed at every moment, you can add it all up and find how far you went.",
     "learn": ["Area under a curve", "Undoing a derivative", "Work from a changing force", "Doing it by computer"],
     "can": "Find the distance covered from a graph of speed.",
-    "try": "Write down your speed each minute on a bike or car ride. Add it up and compare with the real distance."
+    "try": "Write down your speed each minute on a bike or car ride. Add it up and compare with the real distance.",
+    "see": ["maths-integrals/Area under a curve", "maths-integrals/Undoing a derivative", "maths-integrals/Work from a changing force", "maths-integrals/Doing it by computer"]
   },
   {
     "id": "gradients",
@@ -78,7 +85,7 @@
     "learn": ["Partial derivatives", "The gradient as a vector", "The chain rule with many steps"],
     "can": "Find which of three settings changes the result most.",
     "try": "Draw a contour map of a hill. Add arrows that point straight uphill.",
-    "see": ["language-model/Training"]
+    "see": ["maths-gradients/Partial derivatives", "maths-gradients/The gradient", "maths-gradients/The chain rule", "language-model/Training"]
   },
   {
     "id": "differential-equations",
@@ -88,7 +95,8 @@
     "easy": "Some rules tell you how a thing changes, not what it is. Solving them gives its whole future.",
     "learn": ["Growth and cooling", "A mass on a spring", "Starting conditions", "Systems of equations"],
     "can": "Write the equation for a bouncing suspension and describe its motion.",
-    "try": "Hang a weight on a spring. Time ten bounces, change the weight and time it again."
+    "try": "Hang a weight on a spring. Time ten bounces, change the weight and time it again.",
+    "see": ["maths-differential-equations/Growth and cooling", "maths-differential-equations/A mass on a spring", "maths-differential-equations/Starting conditions", "maths-differential-equations/Systems of equations"]
   },
   {
     "id": "numerical-methods",
@@ -98,7 +106,8 @@
     "easy": "Most real equations have no neat answer. A computer takes many small steps and gets very close.",
     "learn": ["Small steps in time", "How errors grow", "Finding where a function is zero", "Checking a result"],
     "can": "Simulate a falling ball with air drag and test it with smaller steps.",
-    "try": "Program a ball falling with drag. Halve the time step until the answer stops changing."
+    "try": "Program a ball falling with drag. Halve the time step until the answer stops changing.",
+    "see": ["maths-numerical-methods/Small steps in time", "maths-numerical-methods/How errors grow", "maths-numerical-methods/Finding zero", "maths-numerical-methods/Checking a result"]
   },
   {
     "id": "optimisation",
@@ -109,7 +118,7 @@
     "learn": ["What to make smallest or largest", "Limits you must keep", "Walking downhill", "Getting stuck in a dip"],
     "can": "Pick the best design when two wishes pull against each other.",
     "try": "Fold a sheet of card into an open box. Find the cut size that gives the most volume.",
-    "see": ["language-model/Training"]
+    "see": ["maths-optimisation/What to make best", "maths-optimisation/Limits you must keep", "maths-optimisation/Walking downhill", "maths-optimisation/Stuck in a dip", "language-model/Training"]
   },
   {
     "id": "vectors",
@@ -120,7 +129,7 @@
     "learn": ["Adding arrows", "Splitting an arrow into parts", "The dot product", "Vectors as lists of numbers"],
     "can": "Add two forces and find the total push.",
     "try": "Pull a book with two strings at an angle. Predict where it goes, then test it.",
-    "see": ["language-model/Word vectors"]
+    "see": ["maths-vectors/Adding arrows", "maths-vectors/Splitting an arrow into parts", "maths-vectors/Dot product", "maths-vectors/Vectors as lists of numbers", "language-model/Word vectors"]
   },
   {
     "id": "matrices",
@@ -131,7 +140,7 @@
     "learn": ["Multiplying a matrix and a vector", "Multiplying two matrices", "Solving many equations at once", "Rotation"],
     "can": "Rotate a shape by multiplying its corners by a matrix.",
     "try": "Draw a triangle on squared paper. Turn it by 90 degrees with a matrix.",
-    "see": ["language-model/Attention"]
+    "see": ["maths-matrices/Matrix times vector", "maths-matrices/Multiplying two matrices", "maths-matrices/Many equations at once", "maths-matrices/Rotation", "language-model/Attention"]
   },
   {
     "id": "data-spread",
@@ -141,7 +150,8 @@
     "easy": "One measurement can fool you. Many measurements show what is usual and how much things vary.",
     "learn": ["Mean and median", "Spread and standard deviation", "Plotting data", "Errors in measurements"],
     "can": "Say whether two sets of lap times are really different.",
-    "try": "Time a pendulum ten times. Find the mean and how far the times spread."
+    "try": "Time a pendulum ten times. Find the mean and how far the times spread.",
+    "see": ["maths-data-spread/Mean and median", "maths-data-spread/Spread and standard deviation", "maths-data-spread/Plotting data", "maths-data-spread/Errors in measurements"]
   },
   {
     "id": "probability",
@@ -152,6 +162,6 @@
     "learn": ["Counting outcomes", "Chance when you already know something", "Distributions", "Choosing at random by weight"],
     "can": "Work out the chance of the next letter after \"q\".",
     "try": "Count which letter follows \"t\" on one page of a book. Turn the counts into chances.",
-    "see": ["language-model/Next word"]
+    "see": ["maths-probability/Counting outcomes", "maths-probability/Chance when you already know something", "maths-probability/Distributions", "maths-probability/Choosing by weight", "language-model/Next word"]
   }
 ]

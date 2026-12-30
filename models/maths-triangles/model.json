@@ -1,0 +1,26 @@
+{
+  "title": "Triangles and angles",
+  "subject": "Maths",
+  "shelf": "Shapes and angles",
+  "summary": "Measure triangles and tents, lay tiles for Pythagoras, turn an arm for sine and cosine, and wrap a radius round a circle.",
+  "device": "Works on phones too",
+  "added": "2026-12-30T22:56",
+  "order": 4,
+  "shared": "maths",
+  "hero": "Pythagoras",
+  "topics": [
+    "Area and volume",
+    "Pythagoras",
+    "Sine, cosine and tangent",
+    "Degrees and radians"
+  ],
+  "also": [
+    "geometry",
+    "trigonometry",
+    "sin",
+    "cos",
+    "tan",
+    "circle",
+    "pi"
+  ]
+}

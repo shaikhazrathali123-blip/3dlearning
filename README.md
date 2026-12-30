@@ -54,6 +54,7 @@ That makes `models/f1-car` with a working starter: turn the model, click a part,
 | `added` | Date. The newest models come first on the home page |
 | `topics` | Names of its lessons. Search links straight to each one |
 | `also` | Other words people may search for, like "Haber process" |
+| `order` | Optional number. Models on a shelf stand in this order, then by name |
 | `color` | Optional. Without it the model takes the colour of its topic |
 | `device` | Optional note, like "Best on a computer with a mouse" |
 
@@ -66,6 +67,14 @@ A link to a lesson opens the model at `index.html#lesson=Equilibrium`. A model w
 ### Full apps
 
 A model can also be a full app of its own, like `models/engine`: change `index.html` and `src/` freely. Load files with relative paths (`model.glb`, not `/model.glb`). Install packages in this folder, not inside a model.
+
+### Maths labs
+
+The 15 maths models share one page and one pencil in `shared/maths/`, so a lab is only a list of lessons. `"shared": "maths"` in `model.json` says so, and the site rebuilds every lab when that folder changes.
+
+To add a lesson, add one `lesson(...)` to `models/maths-<topic>/src/lessons.js`. It holds the numbers to change (`ctl`), the picture (`draw`), the steps that build it up (`steps`), the results, the equations, a practice sum with new numbers each time (`ask`) and the easy text. `shared/maths/draw.js` has arrows, bars, curves, surfaces, springs, axes and points that can be dragged. Then add its name to `topics` in `model.json`, and to `see` in `study/steps/maths.json`.
+
+`npm test` tries every lesson at its lowest, highest and 25 random settings, and looks for broken pictures, bad numbers and long sentences in the easy text. `node shared/maths/make_holo.mjs maths-<topic>` makes the 3D copy for the home page from the lesson named as `hero` in `model.json`.
 
 ### On the home page
 
